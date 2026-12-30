@@ -1,0 +1,1536 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2AC1BC">
+<meta name="description" content="파파쿡스 김밥 QR 주문 메뉴판 — 배민 스타일 메뉴판. 메뉴·가격·옵션은 파파쿡스 김밥 QR 메뉴판(menu.haresel.com/s/papacooks)에서 그대로 옮겼어요. 전화 주문.">
+<title>파파쿡스 김밥 · QR 주문 메뉴판</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAIAAAAlC+aJAAAZaElEQVR42sVad3hVVbZfe+9Tbr+5KTcJKaRAQIoUKYEAgVDEwgyKAg9GxvJ84htwEME24oyOzjg683CeZSwzPhxBQHQsWEAwgtKLSieUEEJIIO3e5NZzzi7vjx2uIaGN4/tevnA/bs456+y1V/v91tpICAE/3o8QIIQQQoAAQCD/AYi2DwQIIYzRj/hG9KMoIARwzq98cYzxH0uTf1UBIQTnghAsv8ZjZtWJphOVTTXVwaamWCQS55ypqurx2Pzp7tw8X0FhSnaOT1pGCBBcYIL+3xRgjMulx6LGlk2VG8qP7/nuzNm6UCxGOQeEECAkV8qFAACiYI9Hy8tPGlKcUzaue+++WQmv+8HW+IEKcN72ykBz+L2Ve1Z/eLDqRKsQoNsUTSPtVpMQLhURjAnDoKZBHQ6l/8CMaTP7jx3fEwAxJsgPMsUPUUC+TAixctnu//nbztOnwnaHZrMpAMA5BwCEkNz6Tu4GQgh5lXMRjZics8FDs+bMK+k/sKu840IP/qgKSLepOtHw9G/Wb918yuG02WyEMSHdACFkWdwwqGUyLjhKmAEhQpCmKZpOCMFcCMHb7g+FTEURs+7o/4v7SolCErb9P1FArv7LLyp+86vPg0HL69UZ40IAIYhzCIdNRllyiq2wW3JRj7Sc3CRfikNVSDRq1teHq443VVQ0VFe1RmOW3abZHapUQz4bDESHl2T/7o83pvk9nP0Tkf1PKCBX/+7K3U//plzTdU0jMhsihEKtcVVFxcNzJk/pO3xkvsOhA0AkHA+HTUa5blM8Xl1VVQCorQmu/ezQ6g8PHqlottk0u11hjAOAopBgMJaX537hlSld81Ou3A5XqoBc/aoVu59cVO7x2BEGxoSiIMNgRtwqG18w55cjCrv7z55tWb/2yLYtVZXHA8FAzDC4EIIQ5HCoaX5nr97+0rJuo8d0w4R89sn+V17cevxo0JvkkLGjqjgUMtPT7a8tuTW365XqcEUKSFnl6w7Pn7Pa6XYAcCGAKDjUYvj9tkceLxszrufB/bWvvrx12+bqcJgqKtE0oihYJlJZKyyLmyYVXGRmOifd1Ovu2cPsDvWPfyhftuQ7XdcVFTEmVBW3thoF+Z43ls3wJjkALh/Tl1dArr7yeMOsaW9TihUVcS6IgoOB2DWDMha/eJPTqf72159//OFhzpHTpcsEJURb2ml7DYJzmQmZJguHDb/fPmdeyZSpA8rXH1708FrTBF0nUodAc2zMuK5/fvkWzuGyufUyCsjExxm/a9byPd/Vu90aY4IQHGiKlpblvvT61EMH6x6Y+1H1yVCSz44QMHZ5eyIEhGDDYOFQ7IafFD27ePKBfbX3/vt70Si32RTOhaLgxobIo4+X/uz2oZxxfK7MX/AHX277OcZo+dKdu3bUejw6YwJjFAmbo8fmvvT6tG1bTtwxc8XZs/HkFAfn4kpWLzeFUq4oKCXV9clHx37+b8u690j/29+nuVyEUo4QMMa9Sfa/vLit+mQTwphzcaUKCAGci4RNhBAY44b60Buv73J7bIxxhIBS4faot90xeOOXR+fP/YhzxeFQKOU/AP9RylPTnLt31v3n3aswITff2teIU4SQEKAouLXF+suLm9qHwAV9BbVfbiJipN/LzPPi4g2vvrwrOcUhVymzCqU8Hrd0XVWUth1KZAwBIDrtWed8ci5OAGMUj1MAbrdrnAsh2m5GCBmG+ffl03v2yrxERsLtVx+Pm9/sqm5tjWGMJMZsboqsWrmfEBIJW/E4tUwGgAQAQsjp0AlBcvVCQCxG5a8Ro503O3E18WtZHCFECOZc6DZF1zVKhXSBNjkGaw1a7yz/NiEnEo4bBo3HzfbClcR+n6xqnD/3g2NHg5mZrueev7Fvv2wA2Lf3lNerZOe6GePAIRy2GhujoVbL5bYJ1GZTIUDTUF6+VwhACCjlp2si56gMCAGqirrmeds5g+AchVrNxoZoLM7cbhsIufHAGDgcJD3DLQQgDLGofWP5icD9YV+yizG26etDWVlpkUh86LBuCZsoMi0wxn/7+NrDB4NpfmddbfTxR9Yse/c2u10vGdm9dEwR50IaNx63ak8H162pWP7WXkqFomCMUTAQmzqjz6InJlDKCMGU8p9NXXbsaNBmVwDAjNGcnKRlq35GCAYBXHDOQQiIRc3qk4FPVx98d+V+rCgEA8a4JRi9/a7i2XNKLIspKo6EzYljXtv0VeWkyVczJiwLUcrp+QbGjAmE0J5vTu3eeSYl1W6a1OuzHT0a+OrLYwgBxhgAY0wURVFVxe229+iZOWfe6OdfnkSwOOf9UDqmAAArigpAVFUdVpJrxC18Xg0iAFKUIkV5vI4+V2c9+KvxT/1hArUoABJc2Oxk1OhCAKyqKgjictkHDsouX39MhiulgnPeIWFg6Qc7d5yyrLaoElwghHZur07A4317Ty1fuuPDf+ypPN4AAKbJBg/NnzKtTyRsMMYzujj7D8wGgLNngtFIXAgoGVmgalgIQOcHLQDs2Fa5fOmO1R/sPV0TAADLYhOu6z1+QmEkbJoWLyj0FfVMBwF1dc1G3BQCxo7vfujAWc45IdgyOaWCSQVEQgEEAFBb24rw968iBNfVhgFACAQA6z6reOj+NY8/un7GLW/t21ujqphzUTIyX1VxNGINGJjl8TgA4JOP9p2obEII+lydmZPrMQzaMQkiWLVi3yMPfP6rBz+fNW1p9ckmRcGCi5JR+QK4YVhDi3MVhQCC91Z+21AfRgiGj8hjjNfVthCCLItRyiX4E+c0wDLaqMVQxxIGiaaCw6mnprkyMt2hVr57R43k4x6PrmqYcz6yNF8+svnr6iMVjQBgt+uDhmTHYxbqlPvcbltKmjOji+fM2dj+vbUIIYSRN8mOMVYUNKI0X+7gxi+rqqsDAJDm9+QXJp+obAYA06KMnbNAuzQqACDJ5+DtcIvgwuPVQKI2gFjMDDTHG+ojQtCevfzyHaGQGYvS1DTH4KG58p4jFU0Vh+qlkJGlBRgL6FR6IhEzGIjVnwnrOu7WPU1ClVBrPBal2TnePldnAUBjQ+jokeaKw22iiofl1p9tBQBqUUYZZbxjGgWAXn38CIS0OEKIMX5VL3/CAt26p4yfWODx6qPLCouHF5gm0zSyY9vJUMgcPTbfn+4FgMrjjcGgcaSiQRKwgdfkpGe4Qq00EQdSeO8+acFAoTfJdv2knkU9M6So7VtPGnF2zaAuTqcOAIcP1UfC7ND+s/LBIcV5x46dBQBKOWOsQxArMpuWjChIz3CEWpmmY0qFy6WMnVAk+wgAMGly/0mT+yee0TRy+GDde+/st9nVYSVd5R+3bjoeDRsHD9RVVzXl5qV6kxz9B2R+vqZS08k5BRAImHVn8aw7i9uL2rq5cu1nxzxedfjINlfctPGYZVnf7K4OBiNJSc78wlRVE5wDY4IxxjpYQPLrJJ9z7v0ljy5c6yHOQHN4wcMjLkYp4nGzfF3F4ue+jkSYz6cXD8+XpXD02KI+V3dBAB6vXT44orRgzWfHEFIuBoci4finqw+8sHgLpcif7rhmcI50zsm3XD1mXHeMQVUJADideo+eWfE45UxQxhljHV1IAoef3tzf47U/9ev1Cx6+dsrUAXIR8vPrjUe2bjqp60p9ffjQwfrKYwG7Xeecdy/yd81LluilW/f0bt3TE1AKAIYUd01OtrWe8yKJVtZ8sn/vnjOqSs7WtR480FBVFXS7bZRaV/fL9vmc8nVX9erSGbMBCMsS1AJK2QViACMkhBgztsfSN7dfe12vhMsKIQDQti0nX1i8LTnVIThoOnG5bRjjUCg+fERXGTCUssaGsISGmkb86R4hICPT26tP+oYvqnBbdwsQgi8+r1y5fK8v2S4E6Lri9doRAkrZiNIC+bpY1Gpqisi9s9mV1FR3IrlTSikDft76zykg8Vk0YsYivKUl5nLr7W9yOLTkVIfP52CMcS4hN7fZScnIfAAgBK98e9dzv//K53NYlOsqvPXOzzK7JIGAESPz1q051p4WOl1acqojyWuXohjngkOSTx86LE+K+usrm9/46zfJyfZ4nKak2t5+d5bLZUvwckYZY/SifAAhRJnowEIlQmSUM8YT/Z94nOblJxX1SJflYveO09QCw+CcwZkzsQP76mR/elhJnsulMSZASHLXSRRCsZjVq5c/s0sS5yCE2L2rVnAcj3Mh8KmToaMV9d9bwKKMcnZ+xepAaAS1WHsGhDEgBBh34ITIiNORpfmqpmAMhmEePlTvcKgIASEIIbR71ymEACHIL0zr1SctHqdEwYQghDoSA4QQpWzMuEL5lsaG1hOVzXaHAiAUBVkW/+6bmnPMFlGKKOP0fAWUDgSSUs6ZAADOBFHQqy9/tWnjyXDIcro0iYvkbU6Xuvmrqv373gZARpw2NxtEwZLNOV3aujXHjx1dLrhAGJqbYuGwdffty+V8oKY65HB8L4px7nLpqz84WL7+KABEwpZhCIyREMAYd3tsb76xe+Cg7H4DchnllApKGbtgEMso4EJQyqR0LgQByMlJ3bZla5rfpSg4wegk5ausbJFVHWEkG6PyEsYoHKa7tp8BJECAphOM8a7tdYBAfm0vCgQQgioON3MmABAmyGZTEiSRc6Fpate8VHkrZTyBhS5mAZCQVcYTAIydUNTn6rTa0xGMO9J/u11J8NQOvJsQcLrU9tTR6dI6MMn2MeZwqLIctReFMY6Eo9Nm9E7yOdrMRTmlHd+FO7gQk9nhXNTbbNrkm3tFwgZp19tACEyTh8OmZfHOq0/EfYIGyXvaf+1Al2Mx2tpqUMbbi2KMe7zaLdP6J2QyximlHQrZ+QowQRnjLLEHSAgxZeqArnneeIy29aUQohbPznb3H5hhs+FYjBKCf/CIhBAcDps5ue4hQ7PsNiWhgKLg1pb4T266KrdrivQZLji1GKO0Q/PmfAUEoxQSeUqa1e2x3zu3OBI1EwvlXGg6+vPLk19/c2pKitbaYigK+Sfb+oAxwhg3NkQmTCx4/5M7Z87qH4tZ0lERAsNgGZmOu2cPT/RKBAfGOaXsUmmUM8EZT7iQ3CHOxaTJ/cZNKAgEorKJotuVwwcDs+98JyPDtfy92/oNSGtsCHMORMFXogbGSFFwLEZDrdHZvxj87OLJG744snDeJ4m2DsY4EorPf3BUSqpL1u+2PpLFGWP8wi4kPZUhxqBDmCMEQsBjvxnfpYszFqWKghgVHq9+cH/zzFuXNjVG/r7itl8+MAwjHmiKUioIwYRgjOWILPGLMEaEYIRRNGY1NUby8tyvLbnllwvGLHtzx/z7PsZElURPUUhTU3TqjD7XT+rLGE/UDS4E44JanPELKSDOZWXGOO+oABJCpPk9f/ivGzHmltXW2HJ79NOnoz+fsWLpku33/GLk6nV3/vzOAW43CTRHAs2xSMQyJYVlglJhGDQUMpubItFwvKjI97tnr33v47t69PQvuO8fzzy10WbTCUGMCVXDgebosOGZDz02nnNxXurjXDYm+KXSKBOciQ4WkEZnjPcfmPPs4hseuO9jIRRNw5Ryu11hTDzz9MZPPz48e87whY+Om//Q6C2bqrZ8XXn4UEP92Ug0anEmVA17PHpWjrf/gC6jRhd275Eejxmv/2XTsje/aw7Ek3wOzrkQoGo40Bzv0zf1T/99s66rQpwHargQMo1iIi6qgPR/6WMd8h0hmDFeWlb0Xy/e+PADn0Wj1OlUKeUYg8/nPHyoec5/fNDjqpTrbuxZNq7ooccmnEuFjDGuqgQhDACmZe355vQTiz7d8EVlQ33M5da9XrtsuSoKbmqIDi7OXPzCTUk+R2cqwrlgjFFKFQSXsoD0okRt7qzDqNFFry9xPrrw0+PHgkk+B4BgjDscKoBWebz1T89seun5bZmZrq75SVnZSb5km6KgaJQ1NoSrTwarTwYbG2MgkMOp+5IdnHPGOFGwZfJgMDL5lp6Lnphos2kXJFJCcMY4pRyfz5CUDvNTzqBDpeisQ+++WX9fMeO535d//GEFJsTp1IQQnHO7XXE4VM7F2fpYTU2YspNtXV6EMEaKQjSNeL12hBDnnHOOMeZcBJtjySn6gofG3jL9mvYT6E6NfswoYpRxcikFmBD8EgokEqs3yfnUHyaNn1j06kvb9u1tUBQi4YAQAkBoGtF1cv50SCTOgciGn2WxUGvcZsM/vbnHvXNKsnKSORed4Wp7F+JcWBZTVA7fd3w6YiFJI/llE7mENKVjeowY1W3Npwf/8c6+fXvORKNM1RRdU4gCnWZbCBAAB8vihmFxzlLTHNdOLLx1Rv8+fbPan1q40CgBALWNqwRvS5moowWEAEDxuNFwNhyNXH5aIQdenAtCyA2T+t4wqe+Bfae/2nB8146aEycCLUHDNJngHUyHbHbFn+HseVXq8JK8klGF6RkeuWty6HTRUQgAArAs1tQU0XVssQtlIblhmV2SFj46snuP1MRfLmsKuXkY4959s+ThjcaGUM2pYO3plqbGaCRics5VVfF4dX+6Kyvbm52T5HDY2nP/y85S5UJ8yfbb77rG5dZtNhUAEo3QSw35Ohyl6eyU7V8vR/YYX/4UkOQ98pzBRSULcYnZXgJfnKeAjBLGuKSFHQ4kcXYeaL7C40qda2LnB9szBHRRpdrOVGHcEW5dygKVx+vraluGj+h2Qan799XEYubgIW3tkJZgjHMhaZcMWlXFbrf9B2DsisN1geZw8fDu7SzWNjCORIwdWyv79stOSXVJhZWERTaUH6o7HSIEcwGMsaxs74G99W8t2bV59zxC0Cer90ZCJucCE2zE6VW9/e8s33voQO3qz++VLdt77lzREjBUlQgAQlBLi9G7b+pLr02XwuWBtFUrdm/dfOK5xTcpqiLaxkromafWfre7zuFUMcEFhUmPPn7dW0u+2fL10fLN844eOfvIgtWvvDE9NdU1+64V46/tMWJUwR0zV767+o7UNDdjghBQEj2zfXtqX/rzzrx8n6bhA/vr5y0scTlsLpdNQsIdW6vffmtv7z7+SMSqPhl44nfj3W67wyFnr4gQtPCRMtPklHLTpELA8qXfNjbEZF9MlkhVxXv3nPni8xOGSTEhAELiiyHF+Zldkn0++/N/3CgLn66pTpcdAKIR6+D+pofmrfZ49Y1fnhw0OFdRiC/Ztefb2jS/Myc3RQihJAJx7v1jy9ef+Mnkvl2yXb9/8ou580a/8uJmhEDTFAD49VM3lK+rnP9g6f59Z77eeHT6zMELfvmRqmIZ4qdrAk88tkbXdYQ5QkTXSVVlS99+/nMHJUBVSWND67bNJ404W/3B/ukzByXQf9m4IgCoOdXc3Bx9ZFGZZLYJXu5yaQMGZfvTXbt2nlYUwrnQdOVvr243zdi9c8sY40r72KeWiMdpLGZRyjkXqoqDQeOB+96/7fZBvft2MU0WjZrxODVNxrmw25SqqtZHF3541z3FSUn2RU9OsNlUXceqquo25YH7VqsaDrXG7A5dUfChA7VzZ7+flZU0bUa/RY+sFULcOn0AIUQIiEWND9/f/+Rja6dM7Vs2vgdjHADJWsqYCARibrfmz3BGI2Y8bhGCgoHo60tuHVFaKA89KB2SOsYguYj8TJTRc1cxwt/nSsEFIaT+bOv8OR9YpkBtAzfEKAuH6Ynjzff/4r1Xl0x/cP777686XDIi99nnJ/nTPYzx3z1Z/tpLW/5n2QyXR59+0xLOydPP3TBlaht/9yZpdjsCALdHmzCx8NvdNV+WH+15VWpeXpJp8TS/w+HUMMaSHCsdcE5bPmXQUN8ai5o+n/1P/32T7KqrKhGCg0CmyRsbWmMxmlfg+e0zN3IuFr/kUxVMFLxpY+UzT29YsmxaerorblAAIES57oY+E6/vUzauh9zU2XNGXT+p95avT2RkJqkaWfTktUbMNEy+9M3tEstQyxx3bYEQoqAw7bnnf/r+u3tmzBqEEAEA0zDLxuV7k/REgWtLo5zz+2av/OrLGl+yrqokGDR69vYV5Kfu2F778bq7o9H4PXes2L+3Oc1v4xzCIXPIsAxF0Rrrw2+9M4sQfLomsOihT1RdbayPVBxuHFKcpalqj17J9y8cdyVneebes2pD+Ymhw7IoA4Kh8ngwJdW26sM7EML79p6ePHHJyDFdfT4HQhCP0/J1lX9985YRpd3k2UMl0UWaMWvwlKkDNV212RSPV09Nda1c9i3npwlBTqftP+4twQQrhDicqserp6a5n/ntF00oQgiWjfIJ1/ciGBEF67pixOk7K/aWrz82b8HYQwfqHlnwkc2mnQdOEIRajZGlXR9edB1nXAi49vqiP/55srz4lxc2rPm0Qt6uacSf7ryqV0ZmplsAtLbEd26rkXOjjmh0+IhuHbbHMGgwEJNT1zHjenSar5gtLTH5/9Q09/SZA9tf/fab2m1bggihNL97xm2DFZW0r5gIIdNkObkeIQQm2KJsy/rqef/5LqWcELTnu7NOF5bJnVqsoSFcVdkcDhkgIBwxGhsilskuoMC5gzZITikxQQMHZQHicickKECAJLLFGJWNz+830N++zrf3iiHFWTm5DgBI87unzbzmEnALAGbOGjC0uKtEUwhBvwHZGV2csoBkZHoWPVEWjVI5mOlC3IueLCvoliLzzY92+Puy58Ivhsn/9fPfl1JA2uQSaPQHX70g22p/XDnBEGRLFJ1PDyTclF//FxspBaCfTCD5AAAAAElFTkSuQmCC">
+<!--
+  ╔══════════════════════════════════════════════════════════════╗
+  ║  파파쿡스 김밥 · QR 웹 메뉴판 (menu.haresel.com/s/papacooks)  ║
+  ║  - 단일 HTML 파일 (외부 CDN·이미지·폰트 요청 없음)             ║
+  ║  - 메뉴·가격·옵션은 아래 <script> DATA 블록만 고치면 됩니다.    ║
+  ║  - 원본: https://menu.haresel.com/s/papacooks/api/menu        ║
+  ║    (2026-12-07 기준 · 카테고리 8 · 메뉴 73 · 옵션그룹 11)     ║
+  ║  - QR 카드: 주문전화 053-955-2345 · 20,000원 이상 무료배달    ║
+  ╚══════════════════════════════════════════════════════════════╝
+-->
+<style>
+  :root{
+    --mint:#2AC1BC; --mint-dark:#189E99; --mint-ink:#0A7A76; --mint-soft:#E7F8F7;
+    --ink:#191F28; --ink2:#4E5968; --muted:#6B7684; --line:#EEF1F4; --line2:#E5E8EB;
+    --warm:#E8590C; --warm-soft:#FFF1E6; --blue:#3182F6;
+    --font:'Pretendard','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','Malgun Gothic','맑은 고딕',sans-serif;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{font-family:var(--font);color:var(--ink);background:#E7EBEF;-webkit-font-smoothing:antialiased;word-break:keep-all}
+  button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;padding:0}
+  input{font:inherit}
+  a{color:inherit;text-decoration:none}
+  img,svg{display:block}
+  .app{position:relative;max-width:480px;margin:0 auto;min-height:100vh;background:#fff;box-shadow:0 0 44px rgba(15,23,42,.14);overflow-x:clip}
+
+  /* ── 상단 바 ── */
+  .topbar{display:flex;align-items:center;gap:9px;height:54px;padding:0 14px;background:#fff;border-bottom:1px solid var(--line)}
+  .mini-logo{width:34px;height:34px;border-radius:10px;overflow:hidden;flex:none;background:#fff;border:1px solid #E1E7EB;box-shadow:0 1px 3px rgba(16,24,40,.10);padding:1px}
+  .mini-logo img{width:100%;height:100%;object-fit:contain}
+  .tb-name{font-size:15.5px;font-weight:800;letter-spacing:-.02em;white-space:nowrap}
+  .tb-tag{font-size:10.5px;font-weight:800;color:var(--mint-ink);background:var(--mint-soft);padding:3px 6px;border-radius:6px;letter-spacing:-.01em;white-space:nowrap}
+  .tb-right{margin-left:auto;display:flex;gap:7px;align-items:center}
+  .tel-pill{display:inline-flex;align-items:center;gap:5px;height:38px;padding:0 12px 0 10px;border-radius:999px;background:var(--mint);color:#06302E;font-size:13px;font-weight:800;letter-spacing:-.02em;white-space:nowrap;box-shadow:0 3px 8px rgba(42,193,188,.30);transition:background .14s,transform .1s}
+  .tel-pill svg{width:16px;height:16px;flex:none}
+  .tel-pill:active{background:var(--mint-dark);transform:scale(.98)}
+
+  /* ── 가게 머리 ── */
+  .store{padding:14px 16px 12px;background:linear-gradient(180deg,#F1FBFA 0%,#FFFFFF 100%)}
+  .store-top{display:flex;gap:13px;align-items:center}
+  .store-logo{width:74px;height:74px;border-radius:20px;overflow:hidden;flex:none;box-shadow:0 4px 12px rgba(16,80,78,.14);border:1.5px solid #DCE6E8;background:#fff;padding:3px}
+  .store-logo img{width:100%;height:100%;object-fit:contain}
+  .store-info{min-width:0}
+  .store-kicker{font-size:11.5px;font-weight:700;color:var(--mint-ink);letter-spacing:.01em}
+  .store-title{margin:2px 0 0;font-size:24px;font-weight:800;letter-spacing:-.025em;line-height:1.15}
+  .store-meta{margin-top:5px;font-size:12px;color:#6B7684;font-weight:600;letter-spacing:-.01em}
+  .store-pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:11px}
+  .pill{display:inline-flex;align-items:center;gap:4px;background:#F4F7F8;border:1px solid #E9EEF0;border-radius:999px;padding:5px 9px;font-size:11.5px;font-weight:700;color:#4A5663;letter-spacing:-.01em;line-height:1.25}
+  .pill.warn{background:#FFF1EE;border-color:#FFD9D2;color:#C0392B}
+  .store-call{display:flex;align-items:center;justify-content:center;gap:7px;margin-top:10px;height:46px;border-radius:12px;background:#fff;border:1.5px solid var(--mint);color:var(--mint-ink);font-size:14.5px;font-weight:800;letter-spacing:-.02em;transition:background .14s}
+  .store-call svg{width:17px;height:17px;flex:none}
+  .store-call:active{background:var(--mint-soft)}
+
+  /* ── 무료배달 배너 ── */
+  .event-wrap{padding:12px 14px 0}
+  .event{position:relative;overflow:hidden;display:flex;align-items:center;gap:11px;border-radius:16px;padding:13px 14px;background:linear-gradient(112deg,#2AC1BC 0%,#1EA9A4 100%);color:#fff;box-shadow:0 6px 16px rgba(42,193,188,.28)}
+  .event-emoji{position:relative;z-index:1;width:44px;height:44px;border-radius:13px;background:rgba(255,255,255,.24);display:grid;place-items:center;font-size:23px;flex:none}
+  .event-body{position:relative;z-index:1;flex:1;min-width:0}
+  .event-badge{display:inline-block;font-size:10px;font-weight:800;background:rgba(255,255,255,.24);padding:2px 6px;border-radius:5px;margin-bottom:4px}
+  .event-title{margin:0;font-size:14px;font-weight:800;letter-spacing:-.02em;line-height:1.32}
+  .event-desc{margin:3px 0 0;font-size:11px;font-weight:500;opacity:.95;line-height:1.38}
+
+  /* ── 주문 방식 토글 ── */
+  .order-area{padding:11px 14px 9px;border-top:1px solid var(--line);margin-top:12px}
+  .seg{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:#EFF2F5;padding:4px;border-radius:14px}
+  .seg button{height:44px;border-radius:10px;font-size:15px;font-weight:700;color:#8B95A1;display:flex;align-items:center;justify-content:center;gap:6px;letter-spacing:-.02em;transition:background .16s,color .16s,box-shadow .16s}
+  .seg button .ico{font-size:16px;line-height:1}
+  .seg button.on{background:#fff;color:var(--mint-ink);font-weight:800;box-shadow:0 1px 5px rgba(16,24,40,.12)}
+  .area-note{display:flex;align-items:flex-start;gap:5px;margin:9px 2px 0;font-size:11.5px;line-height:1.45;color:#6B7684;font-weight:500;letter-spacing:-.01em}
+  .area-note b{color:#3E4752;font-weight:700}
+
+  /* ── 카테고리 탭 (배민식 알약) ── */
+  .tabs{position:sticky;top:0;z-index:30;display:flex;gap:7px;overflow-x:auto;background:rgba(255,255,255,.97);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);border-top:1px solid var(--line);padding:9px 12px;scrollbar-width:none}
+  .tabs::-webkit-scrollbar{display:none}
+  .tabs.stuck{box-shadow:0 5px 14px rgba(16,24,40,.07)}
+  .tab{flex:none;height:44px;padding:0 15px;border-radius:999px;border:1px solid var(--line2);background:#fff;font-size:14.5px;font-weight:700;color:#4E5968;letter-spacing:-.02em;white-space:nowrap;display:inline-flex;align-items:center;transition:background .14s,color .14s,border-color .14s}
+  .tab.on{background:var(--ink);color:#fff;border-color:var(--ink);font-weight:800}
+
+  /* ── 메뉴 목록 ── */
+  .menu-sec{padding-bottom:2px;scroll-margin-top:62px}
+  .sec-head{display:flex;align-items:center;gap:6px;padding:17px 16px 6px}
+  .sec-head h2{margin:0;font-size:18px;font-weight:800;letter-spacing:-.025em;display:flex;align-items:center;gap:6px}
+  .sec-head>span{font-size:12.5px;font-weight:700;color:var(--muted);align-self:flex-end;padding-bottom:2px}
+  .catbadge{display:inline-flex;align-items:center;font-size:10.5px;font-weight:800;padding:3px 7px;border-radius:6px;background:var(--warm-soft);color:var(--warm);letter-spacing:-.01em;line-height:1.15}
+  .catbadge.best{background:#EAF2FF;color:#2563EB}
+  .sec-note{margin:0 16px 4px;font-size:11.5px;color:#8B95A1;font-weight:600;letter-spacing:-.01em;line-height:1.45}
+  .menu-item{display:flex;width:100%;text-align:left;align-items:flex-start;gap:12px;padding:13px 16px 14px;border-bottom:1px solid var(--line);transition:background .12s}
+  .menu-item:active{background:#F8FAFB}
+  .menu-item.tbd{cursor:default}
+  .menu-item.tbd:active{background:transparent}
+  .mi-body{flex:1;min-width:0}
+  .mi-badges{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:5px}
+  .badge{display:inline-flex;align-items:center;font-size:11px;font-weight:700;padding:3px 6px;border-radius:5px;letter-spacing:-.01em;line-height:1.15;background:#F1F3F5;color:#4E5968}
+  .badge.age{background:#FFF0F0;color:#E03131;font-weight:800;padding:3px 7px}
+  .mi-name{font-size:16.5px;font-weight:700;letter-spacing:-.025em;line-height:1.3;color:var(--ink)}
+  .mi-desc{margin:3px 0 0;font-size:12.5px;color:#6B7684;line-height:1.45;letter-spacing:-.01em}
+  .mi-prices{margin-top:5px}
+  .mi-pl-single{font-size:16px;font-weight:800;color:var(--ink);letter-spacing:-.02em;line-height:1.35}
+  .mi-thumb{position:relative;width:92px;height:92px;border-radius:14px;overflow:hidden;flex:none;border:1px solid rgba(16,24,40,.05)}
+  .mi-thumb svg{width:100%;height:100%}
+  .mi-plus{position:absolute;right:5px;bottom:5px;width:30px;height:30px;border-radius:50%;background:#fff;box-shadow:0 2px 6px rgba(16,24,40,.22);display:grid;place-items:center;font-size:20px;font-weight:500;line-height:1;color:var(--ink)}
+  .mi-tbd-chip{position:absolute;left:0;right:0;bottom:0;background:rgba(25,31,40,.72);color:#fff;font-size:10.5px;font-weight:800;text-align:center;padding:4px 0;letter-spacing:-.01em}
+  .menu-end{padding:18px 16px 6px;text-align:center;font-size:11.5px;color:#7A8591;line-height:1.5}
+
+  /* ── 푸터 ── */
+  .footer{margin-top:10px;background:#F7F8FA;border-top:1px solid var(--line);padding:18px 16px calc(104px + env(safe-area-inset-bottom))}
+  .foot-brand{display:flex;flex-direction:column;align-items:center;gap:8px}
+  .foot-wordmark{display:block;width:min(246px,100%);max-width:246px;height:auto;object-fit:contain;background:#fff;border:1px solid #E6EBEE;border-radius:14px;padding:12px 12px}
+  .foot-addr{font-size:12px;color:#6B7684;font-weight:500;text-align:center;margin-top:2px}
+  .foot-info{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+  .foot-info li{display:flex;gap:8px;font-size:12.5px;line-height:1.45;color:#4E5968;letter-spacing:-.01em}
+  .foot-info .k{flex:none;width:62px;font-weight:700;color:#5F6C79}
+  .foot-info a{color:var(--mint-ink);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+  .foot-notice{margin-top:16px;border:1px solid #E3EAEC;background:#FBFEFE;border-radius:12px;padding:12px 13px;font-size:11.5px;line-height:1.55;color:#5F6C79;letter-spacing:-.01em}
+  .foot-notice b{display:block;font-size:12px;color:#33404D;margin-bottom:3px;font-weight:800}
+  .foot-notice ul{margin:0;padding:0;list-style:none;display:grid;gap:2px}
+  .foot-copy{margin-top:16px;text-align:center;font-size:10.5px;color:#7C8794;letter-spacing:-.01em}
+
+  /* ── 하단 장바구니 바 ── */
+  .cart-bar{position:fixed;left:50%;bottom:calc(13px + env(safe-area-inset-bottom));z-index:40;width:min(456px,calc(100% - 24px));height:56px;border-radius:15px;background:var(--mint);color:#07302E;display:flex;align-items:center;gap:10px;padding:0 16px;box-shadow:0 9px 22px rgba(42,193,188,.38);transform:translate(-50%,140%);opacity:0;pointer-events:none;transition:transform .26s cubic-bezier(.2,.8,.2,1),opacity .2s}
+  .cart-bar.show{transform:translate(-50%,0);opacity:1;pointer-events:auto}
+  .cart-count{min-width:25px;height:25px;border-radius:50%;background:#07302E;color:#fff;font-size:12.5px;font-weight:800;display:grid;place-items:center;padding:0 6px}
+  .cb-label{font-size:15.5px;font-weight:800;letter-spacing:-.02em}
+  .cb-price{margin-left:auto;font-size:16px;font-weight:800;letter-spacing:-.015em}
+
+  /* ── 플로팅 전화 버튼 (우측 하단 고정) ── */
+  .fab-tel{position:fixed;right:max(16px,calc((100% - 480px) / 2 + 16px));bottom:calc(20px + env(safe-area-inset-bottom));z-index:45;width:56px;height:56px;border-radius:50%;background:var(--mint);color:#fff;display:grid;place-items:center;box-shadow:0 6px 16px rgba(42,193,188,.42),0 2px 6px rgba(15,23,42,.14);transition:bottom .2s ease,transform .14s ease,opacity .18s ease,background .14s}
+  .fab-tel svg{width:26px;height:26px;pointer-events:none}
+  .fab-tel:active{background:var(--mint-dark);transform:scale(.96)}
+  body.cart-on .fab-tel{bottom:calc(81px + env(safe-area-inset-bottom))}
+  body.sheet-open .fab-tel{opacity:0;transform:translateY(12px) scale(.9);pointer-events:none}
+
+  /* ── 딤 + 바텀시트 ── */
+  .backdrop{position:fixed;inset:0;z-index:50;background:rgba(15,23,42,.52);opacity:0;pointer-events:none;transition:opacity .22s}
+  .backdrop.show{opacity:1;pointer-events:auto}
+  .sheet{position:fixed;left:50%;bottom:0;z-index:60;width:min(480px,100%);max-height:90vh;display:flex;flex-direction:column;background:#fff;border-radius:22px 22px 0 0;box-shadow:0 -12px 34px rgba(15,23,42,.20);transform:translate(-50%,105%);pointer-events:none;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+  .sheet.open{transform:translate(-50%,0);pointer-events:auto}
+  .sheet-grab{flex:none;width:40px;height:4px;border-radius:2px;background:#DCE1E6;margin:6px auto 2px}
+  .sheet-scroll{flex:1 1 auto;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:0 16px 8px}
+
+  /* ── 옵션 시트 ── */
+  #optionSheet{max-height:90vh}
+  .opt-head{padding:12px 0 12px}
+  .opt-name{font-size:20px;font-weight:800;letter-spacing:-.03em;line-height:1.28}
+  .opt-desc{margin-top:5px;font-size:13px;color:#6B7684;line-height:1.45;letter-spacing:-.01em}
+  .qty-row{display:flex;align-items:center;justify-content:space-between;padding:10px 0 12px;border-top:1px solid var(--line)}
+  .qty-row>b{font-size:16px;font-weight:800;letter-spacing:-.02em}
+  .stepper{display:inline-flex;align-items:center;border:1px solid var(--line2);border-radius:12px;background:#fff;overflow:hidden}
+  .stepper button{width:44px;height:44px;display:grid;place-items:center;font-size:21px;font-weight:500;color:var(--ink);line-height:1}
+  .stepper button:disabled{color:#C9D0D7}
+  .stepper span{min-width:34px;text-align:center;font-size:16px;font-weight:800}
+  .opt-group{padding:14px 0 2px;border-top:1px solid var(--line)}
+  .grp-head{display:flex;align-items:center;justify-content:space-between;gap:8px}
+  .grp-title{font-size:16.5px;font-weight:800;letter-spacing:-.025em}
+  .req{font-size:11px;font-weight:800;color:#fff;background:var(--ink);padding:3px 8px;border-radius:999px;letter-spacing:-.01em;flex:none}
+  .optb{font-size:11px;font-weight:800;color:#4E5968;background:#EFF3F5;padding:3px 8px;border-radius:999px;letter-spacing:-.01em;flex:none}
+  .grp-sub{margin-top:3px;font-size:12px;color:var(--muted);font-weight:600}
+  .opt-list{display:flex;flex-direction:column;margin-top:6px}
+  .opt-row{display:flex;align-items:center;gap:11px;width:100%;min-height:52px;padding:8px 2px;text-align:left}
+  .opt-row + .opt-row{border-top:1px solid #F2F4F6}
+  .radio{width:24px;height:24px;border-radius:50%;border:2px solid #D5DAE0;flex:none;display:grid;place-items:center;background:#fff;transition:border-color .12s,background .12s}
+  .opt-row.check .radio{border-radius:7px}
+  .opt-row.sel .radio{border-color:var(--ink);background:var(--ink)}
+  .opt-row.sel .radio::after{content:"";display:block;width:8px;height:8px;border-radius:50%;background:#fff}
+  .opt-row.sel.check .radio::after{content:"✓";width:auto;height:auto;border-radius:0;background:none;color:#fff;font-size:14px;font-weight:800;line-height:1}
+  .opt-row.off{opacity:.36;pointer-events:none}
+  .opt-label{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;font-size:15.5px;font-weight:600;color:var(--ink);letter-spacing:-.02em;line-height:1.3}
+  .opt-row.sel .opt-label{font-weight:800}
+  .opt-price{flex:none;font-size:15.5px;font-weight:700;color:var(--ink);letter-spacing:-.02em;white-space:nowrap}
+  .opt-row.sel .opt-price{font-weight:800}
+  .opt-empty{padding:16px 0 10px;font-size:13px;color:var(--muted);font-weight:600}
+
+  .sheet-footer{flex:none;padding:10px 16px calc(12px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:#fff}
+  .opt-foot{display:flex;align-items:center;gap:12px}
+  .min-order{flex:none;font-size:11px;font-weight:600;color:#6B7684;line-height:1.3;letter-spacing:-.01em}
+  .min-order b{display:block;font-size:14.5px;font-weight:800;color:var(--ink);letter-spacing:-.02em}
+  .btn-cta{flex:1;height:54px;border-radius:14px;background:var(--mint);color:#07302E;font-size:16.5px;font-weight:800;letter-spacing:-.02em;transition:background .14s,transform .1s}
+  .btn-cta:active:not(:disabled){background:var(--mint-dark);transform:scale(.995)}
+  .btn-cta:disabled{background:#E4E8EC;color:#9AA3AE}
+
+  /* ── 장바구니 시트 ── */
+  #cartSheet{max-height:100vh}
+  .cart-head{flex:none;display:flex;align-items:center;gap:8px;padding:1px 16px 4px}
+  .cart-head h2{margin:0;font-size:20px;font-weight:800;letter-spacing:-.025em}
+  .mode-tag{font-size:11.5px;font-weight:800;padding:4px 9px;border-radius:999px;background:var(--mint);color:#06302E;letter-spacing:-.01em;line-height:1.2}
+  .mode-tag.pickup{background:var(--warm-soft);color:var(--warm)}
+  .cart-head .close{margin-left:auto;width:36px;height:36px;border-radius:50%;background:#F2F4F6;display:grid;place-items:center;font-size:15px;color:#4E5968;line-height:1}
+  .cart-type{flex:none;padding:2px 16px 8px}
+  .type-switch{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+  .type-switch button{height:46px;border-radius:12px;border:1.5px solid var(--line2);background:#fff;font-size:15px;font-weight:700;color:#8B95A1;letter-spacing:-.02em;display:flex;align-items:center;justify-content:center;gap:6px;transition:background .14s,color .14s,border-color .14s}
+  .type-switch button.on{background:var(--mint);border-color:var(--mint);color:#06302E;font-weight:800;box-shadow:0 3px 10px rgba(42,193,188,.28)}
+  .call-guide{margin:2px 0 10px;padding:13px 14px;border-radius:14px;background:var(--mint-soft);border:1px solid #BFEAE7}
+  .cg-title{font-size:15px;font-weight:800;color:var(--mint-ink);letter-spacing:-.02em;line-height:1.35}
+  .cg-body{margin:6px 0 0;font-size:13.5px;line-height:1.55;color:#3E4752;letter-spacing:-.01em}
+  .cg-body b{color:#08635F;font-weight:800}
+  .cart-item{padding:12px 0;display:flex;flex-direction:column;gap:3px}
+  .cart-item + .cart-item{border-top:1px solid var(--line)}
+  .ci-top{display:flex;align-items:flex-start;gap:8px}
+  .ci-name{flex:1;min-width:0;font-size:18px;font-weight:800;letter-spacing:-.025em;line-height:1.3;color:var(--ink)}
+  .ci-price{flex:none;font-size:18px;font-weight:800;letter-spacing:-.015em;color:var(--ink);white-space:nowrap}
+  .ci-opts{font-size:13.5px;color:#4E5968;line-height:1.45;letter-spacing:-.01em;font-weight:500}
+  .ci-bottom{display:flex;align-items:center;gap:8px;margin-top:5px}
+  .stepper.sm button{width:38px;height:38px;font-size:19px}
+  .stepper.sm span{min-width:28px;font-size:15px}
+  .ci-unit{font-size:12.5px;font-weight:700;color:#6B7684;letter-spacing:-.01em;white-space:nowrap}
+  .ci-remove{margin-left:auto;flex:none;width:34px;height:34px;display:grid;place-items:center;font-size:14px;font-weight:700;color:#8B95A1;line-height:1;border-radius:50%;background:#F4F6F8}
+  .cart-empty{padding:30px 0 26px;text-align:center;color:#8B95A1;font-size:14px;font-weight:600}
+  .cart-empty button{margin-top:12px;padding:11px 18px;border-radius:11px;background:var(--mint-soft);color:var(--mint-ink);font-weight:800;font-size:13.5px}
+  .order-note{margin:8px 0 0;padding:10px 12px;border-radius:12px;background:#F7F8FA;border:1px solid var(--line);font-size:12.5px;line-height:1.5;color:#4E5968;letter-spacing:-.01em}
+  .order-note b{color:var(--ink);font-weight:800}
+  .total-row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px;padding:13px 14px;border-radius:14px;background:#F0FAF9;border:1px solid #CDEFEC}
+  .total-row .tl{font-size:16px;font-weight:800;color:#33404D;letter-spacing:-.02em}
+  .total-row .tv{font-size:26px;font-weight:800;color:var(--mint-ink);letter-spacing:-.025em;white-space:nowrap}
+
+  /* ── 무료배달 게이지 ── */
+  .free-meter{margin:4px 0 2px;padding:9px 11px 10px;border-radius:12px;background:#F0FAF9;border:1px solid #CDEFEC}
+  .free-meter.warn{background:#FFF7E8;border-color:#FFE2B0}
+  .free-meter.done{background:#EAF8F1;border-color:#BFE8D2}
+  .fm-head{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;font-weight:800;color:var(--mint-ink);letter-spacing:-.01em}
+  .free-meter.warn .fm-head{color:#8A5A00}
+  .fm-head .fm-goal{font-weight:700;font-size:11px;color:#6B7684}
+  .fm-track{position:relative;height:8px;border-radius:999px;background:#D8EBEA;margin:7px 0 6px}
+  .free-meter.warn .fm-track{background:#F6E1B8}
+  .free-meter.done .fm-track{background:#C9EBDA}
+  .fm-fill{height:100%;border-radius:999px;background:var(--mint);transition:width .25s}
+  .free-meter.warn .fm-fill{background:#F0A020}
+  .free-meter.done .fm-fill{background:#20B26B}
+  .fm-tick{position:absolute;top:-3px;width:2px;height:14px;margin-left:-1px;border-radius:1px;background:#9DB3B1}
+  .fm-msg{font-size:11.5px;font-weight:700;color:#3E4752;line-height:1.42;letter-spacing:-.01em}
+  .free-meter.done .fm-msg{color:#0A7A76}
+
+  .cart-footer{flex:none;padding:10px 16px calc(12px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:#fff}
+  .btn-call{display:flex;align-items:center;justify-content:center;gap:7px;width:100%;height:58px;border-radius:15px;background:var(--mint);color:#06302E;font-size:17.5px;font-weight:800;letter-spacing:-.02em;box-shadow:0 6px 16px rgba(42,193,188,.34);transition:background .14s,transform .1s}
+  .btn-call:active{background:var(--mint-dark);transform:scale(.995)}
+  .btn-call .ph{font-size:19px;line-height:1}
+
+  /* ── 토스트 ── */
+  .toast{position:fixed;left:50%;bottom:calc(88px + env(safe-area-inset-bottom));z-index:90;transform:translate(-50%,16px);max-width:calc(100% - 44px);padding:11px 16px;border-radius:12px;background:rgba(25,31,40,.93);color:#fff;font-size:13px;font-weight:600;line-height:1.4;text-align:center;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;box-shadow:0 8px 22px rgba(0,0,0,.24);letter-spacing:-.01em}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .toast.high{bottom:calc(160px + env(safe-area-inset-bottom))}
+
+  body.locked{overflow:hidden}
+
+  @media (max-width:359px){
+    .tab{padding:0 12px;font-size:13.5px}
+    .tb-tag{display:none}
+    .mi-thumb{width:84px;height:84px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition-duration:.01ms !important}
+  }
+</style>
+</head>
+<body>
+
+<div class="app" id="app">
+  <header class="topbar">
+    <div class="mini-logo" id="headerLogo"><img src="data:image/webp;base64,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" alt="파파쿡스김밥 로고" width="34" height="34"></div>
+    <div class="tb-name" id="topName">파파쿡스 김밥</div>
+    <span class="tb-tag">QR 주문 메뉴판</span>
+    <div class="tb-right">
+      <a class="tel-pill" id="topTel" href="tel:0539552345" aria-label="전화 주문 053-955-2345"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>전화 주문</a>
+    </div>
+  </header>
+
+  <section class="store" id="store">
+    <div class="store-top">
+      <div class="store-logo" id="storeLogo"><img src="data:image/webp;base64,UklGRoAXAABXRUJQVlA4IHQXAABwYQCdASrwAPAAPjEYiUOiIaESKI3IIAMEsbdwtSh4MP+0Dbne2fkv0aW1ven+WdC0Yz1T9ifx/5n/zP5p84B+kn+N/tH45d4L9oPUB/Iv7P/0P9D7rv+i/U33O/rh+nPwAf0f/Gejl7J/oAfsN6YP7XfB1+237Xez3/2taI8Uf0j8W/Mf+Tf0/8hPQfxK+DfXf9vOeDEX+I/WL7D/eP2w/MP5a/SLxR+QX936hH4f/Gf63+Sf7s/6r3GdmLo/+s9AL1i+cf4D8vP8R+53tU/y/45e4/2G/1X2Z/YB/Jv55/ifzH/yf//6CKgB/K/6h/tv8P+8P+M+lf+K/3/+C/LX2ufln92/5n+E/y/7NfYN/IP6B/oP7f/kP/P/k////0vvU9iP7jex7+pX/aL2425zoCj3IGH5a3zod+0rsU/sfdfr9Q3bJDzqZ1YsV0noOl1+CaIZSq+lfEq3HO6rxkLqqbINF8IzfI3Y7QaF3IYYedCAGSZ2vgUBPPcHDdtf13E5dCp9qyjQmKLNuqm5qvPQH5OTYRGh9bUUxpE7un7SQ+A8qkwPlbdzTg6h877fLaSEibDF4R2CyM2Z2Elzb3bAlKujZXalm4a69NRRHeIR3N9pMzh6FSgeJXFOtWrIoXZy1XX1DUoSPsKp7zrK3DMHIbT+0KF3/qFHbApg4wq3fQbDUIZblGz5uwAoM9s3hXAfy2jGOEILIhZ09lTtOyxqywC01vg7xC7Ucf88DsDDErsdRfAWf+Lhaf+xUW34hojPtoe1WtCkka7JieQCIrYTfyqb5iE7g8kp6PsxiKdnPtQ6s0lxSq5ZdWicI9z1FxZYXSkc0jGj1Y+vRM10hlKUudCfVynwhdmzpwzagrqT/1veOb88+998GMjnZrTsuQPkyUC8MT6zaGF0MerElZ1rbZYuNYpNZax2dvMoCKh/ytOGrYvcDnvU5i/QA2JUKaAJ9H1se4xirzC7jTngK9V2Jr0XEgNY71p7xiVCqBml6/XxJaKGJF6E19oe+cPXuE4aYM0vX6oQqSOAOgWKFqXwv2k+gAD+/4sMxcbfgeglWRL3378V9jC3yDhRxr3Oo03Ed5wRHy0Wif1smTp14EGFkum1wWTu8VnkiUXM1GrWA7eAFsrMo/nttyMsBrDg6OE09/51WW+DbCaVgQPxFG+bbeEhHkKKL1NPxnfWWS3Juv5M6/bO2NNZzUKQFZcaJHSwroJZf+euPt23vW+ZNIDl+cuWqSPDaxWM8W9qKTRB/wN+eYSjmPzfQDL0G0FXeNhKCOMmZsLwl7myRN7RMQM9+GlXLryYILmcCYE72Hpo3kLstwSsyjrxypwHQrqGB9bhElz/8rvwK06ufkO5f5u/c0w7K93hnfInMY7kH/02X8L1Z7QmYNFMGpvJ0cfqU6mpzKRl1pP0G5C8cZc0E9Aa+3bnzOG64aWxwjV5IDgqaTeBg4J3SBCAuD9DyoBg64f4lH/Zf0u/eJwG++RBW7+6Juxas6W4LWBQE8Ht99HwerxcVi4V/WhO3EPFf84YL1IthAuTo5genm62j5RXSgCTNTQKqFoR/BPuk2j0NX31IeNO2YRIYDgdugo9KNRk3+NwZV+d4wRWFyvHjUhr2RgmR6P+9VM0Yls57nDfun+fMLI08cLsVYaf8rHwYpm8ZGfQCv+UNdR4ki4ZyZpsLt3/365AFX/ghlo6xlb3rQOZq/PLgvhv0gwOcA+kvXCfoa9wNgPhmpqUThf5VjnQYp1I0AWxYYaUn4vvO4oBLWPUHw1k2Ygt376kArGVz7Umgh6D5fa5DNQmqAf2qqCXiDl/b/VIiyKgCk6eabXrTqogiSdYHfsjN8jM+aUV5GAI81GhTOAco/GfmTh7SiokLLkFPY9RDXg6xnLjh48c8rshDb6AaD60iH25alS39ibXugftQ5ZV8DlYweS73ogYrGGQM9e2V/kIKUvPXSf/zQ/PPgRc7I6yco5weQR9/VhSIL40Bu/Ds0v/hH4dVlqt6ccG58WEadtWn6Gn8QL321ABmsGf2ChdFYFt3iokHCNe3XUyhN1INLHxXAN2rHYr6tWDh6u8Uv4d1ujNWE8r5MlcBOWQn8AfbgcWX92Gp9p9ZG5bsN/S0OmFVvZ88shcKtbgA7ZI3XGJLqxKa/p2cypKTiA8kMJUkTOM2x17DvUowslGWZGEJG3hU6tK3IvAnTLiToc5cqrNVSxvV8Yf+Y4ANVfZNlQMryjCi92+y9kJjH0HRvAUxYHrYWYHV3zxfK5cQiE0gZx7dbcsn9dAHS0znh0BHZXYpq9vgfISWOx7EmAMjfOHL0Y5Es7BKe05UfPxf6zcjgQnaRhSa/ZZ+K8biErYNv310R3lx0or+hc/RNj7EpsxTY51A+R5zG6ZBcLLlqilxajttKyTb977q1XVls1aL80T+XhzDrvUO9LPfdE4mPq529aDicXUxu/HjIGrAh3Sh1cbLoseMgXK5lM/8WOow3xgQF5WQnoKnCIzunauo21zo4QpyuC/V9eEHj2zTVIm780BNM4FwS/0r6G95zCgG0vVnSwhKXrs34Mi81hUFlRV1RqgEHFBdEtoTF6DW4aHbP5d9yFcJqfLORRx+ZLT08Ur/HDSCt+lObN0bSjPjsrZP8DNeD5lLm+mjvvpK3OIzYK9lgh2Cn2X6N8LNzRcZ5A1NMz5FHB9m20wQho7RzM0DTtQ8PIE6ypqEQH2m2XRLsFzTkHuMWhvTyVAwqS6toEwSGxFvmIFCUdb457GjeoSVcHLJTwzhQ5Q8xqeT6x6Sx7ccBBk2srO07+fSj/RarmTaQgrCooDXhTSjWRwJCYvCE3Cy2dTlA9oHoa4Ju3YyAgZhTkp9i69gGFtGklEJUNkTpzoDfHC0cv25yGPIvChx4rOQf3E6SWUoXZ5oFvnwHs+Kr0OLItFXo+SUCa7GseRA/XZptcNyC37X7ds3p4nz2fD8dY5fv5ahVB3vY6kcgOSgwiSUDMmbb5/uXeLnK0d7p1w4IGrcSbQRehGBDC0Q4ElO9Jp5yRGNf3EpARJ5ZUhU0B0wPfajk6cZo4Coxswv8mgITEkQ3noKzdK8iJSu2F0A3w6aVvuJJmkLHipLIxWzaPgLbKGA0N1HKel2QuiHytcOhF9G7wg68n/KTdg5t0J4ibOeKjCsmAoRjmSkWrL/6tprydABd94eKefk+NfnptYyazyYUgQ2b+ewc9i3wkecJY8Th1UhG/2EH5yp/8vTf7rf3wfJQB+RmE7MlY2qlpavY/A5d//go4GKlezeUPsZZc2+hzqLwM/GzApgAY0WZRFLR1GAXxVV+P7cPp/LlMQFBa/oCrORldPhU0yCJtSsHLBJ1HM3BH0lF5Y+i8vJDX/bUtPbBxGnBu2IZR67KSeBQH/RjAipDpzoyQtq4RHIQTdaijk6kR5VgNu1Lvl8IR+QgxWbVCJXeSPI9OytlBS3/QREhaMM/Zysi0Yt9fstl0V9jiE6+Th+douWf4EzaVBntvEpAz4gKMHwwN9WclC57qUXX6D8URFFgZHQA2ziTSZNXVB4Z3bMCzsgEvdXBAwDJC3C0HVka2UnjGwXoCZLdzzU3hlYsjZB7MvrWFxH5vjrI1mFyM0MKy3zoquXazx7actPLEtKFPUSi0pIjgVzHMqbviz7n6Wu9vB6rUaz2hUuKhWVg3siPgQQAZccQ5AAAgenS/VvmRctGKeYoW2WUL+LORWzsycaEzb0xF4mizZBRsNanJMCkK1qG9TjTNMrGQvQ30VkxBCfrEtxmTJ7RX0VrjFVoQisEEDMQsr9ufmrsigyMAJvqMagvjvHeUjlDk3pPZ8PHhyqFJt1TAop1PpE3fx8OWpb1YH7Rvl4BqaK0qjPyxGVXkcbFFyELM/9mT+KDBVyOAY5r5fPbctYguOAn/xCMFpXsa7gReX9gMn68bDYZcgjVGaRx+awNOhKY8gPzMoSyiBGAn3gPm+A8/QMUiJrwPHa5Kna/IypnL7nB/2XtofZBttJDESqKmGK7tpv+dnP3hQ1g/pDf/ZAj60MbRA4p+iw1H2lZHu2uo39UbwAUZlojmMLnRPBES5h4OG/R/l+tifA7YuhLXaLqhte+ggPIVFCYpqhggT0u21u/LNvpv71KIPs8pbA3IOz4XdrqdWBfapakkQnoVOSmhRBcih5332U9sS7OchcDqHNX8HliT1Jmh6LeHdLSgWHMRQbwq568jX++w0EXKhGjyAn5Hj3ytNNWRyzx0XVynDXspA3huzthr7Rdie5EqZKwWzqf0RCdejFv8fBt6u+IUhhNQQX/Ul1C9KdkLRGKDfaipxjijJMtMlfTzclEQaoUd+H5emPvjZCbAABGAYZsk/15345HmsCt9I0jUdht0zzF4JRqU6gC3oRMy+SwOybtzn4aipTuxkvxEcNVUdGWGql48UvArEGtV+reF3bztXVF0D/ChC8rW2zNVQokuBxyfHRMUfYmSznJ4UgPiarRnk8qgAFlRoStRPmqxhJHErFUqg3MHmoJjg2zbk0HzxRO07AM931R3Z66VuKyltBd3mPHCMUIJgZvFBWIZEPENVUk+y1Ks1078duT6f0FNx5ZCBoHjZM8QG2JBTDZx12YBy1NvlEE+zRf6cyNRxeup95jsjWYKuZpYGLawlh9GBqip68KqAWAXXqMfWhlvdYnpIaMGlmAh4Gt+jOLxTvxD9Q3LrosyDEAYFEfbT+dLHvLwpEePsBtxiaHuEd9jz7zj/n4/Qo1S/gKSOtOdc8pzqigIj/+UxbHVkEJlMD0OhdEqLfM3Bh0XoN1YWX2fzSg8GuPCFlXqEXxIqFCsXRB70qnixEMRNCkAGkb7CG2vQPXkvpPiZ16YGk6O1mYRMf5842lJDuKTD3VynTysi+BGSX8oIOGKiMilXro7A3A8gJo5Y0QBjDDFZBlYIoMaVSzgizrS4iDZFR1gH5FRcd7kSNt2mfBGDpRVYENECri242S3dEEQRZxvMZjk/v4dN4HtwHrxkU7tUwk/3WT81h8VXpC4+8Tq1Jcpx0DcQu00DrPDwX8eDCN5uXCgXoSJwGRbnqwuZkopOMT0bbcXZ6bB2DvIUieICDQ8iMPlqUTY+/fxee7i7K1/vtr4z/7KQDMXXnXuQ6g0XzChHp+G9anllRAaDYcmdeLLe6PWKilO4t3v142x90Z1R/KfmGS6+tFmHm93WmjYWuixMJdz+NV2tIfkYMGHpxqKAyCKH94dTOTtBoev27QD1T2C74dkkBfsAp+v/Pm0/3Er6YfKAfYWM7TSOVKyZhyhlHT43c+wnafrMQDU0n7BIxblSmCA5azGDd0dMRfr3R0wZNr+Axq3b7uu7eTucfaBgt4hv9LZTuBelPocIpLlDKbmRqaC4f33TyWN9I+A9AjrXOt/XZTOQzFBVIY/H/fZa0zOIBk2D/PuqRSDJLn+4m7u7v/vtJGbY3oKD/Y3xtzY6ZuvcmEgW1skuUevtPIu2eVzUkvXsIyChXRvFdVYIsdXQkPjJNv0VkUoaMDQSK5hvkNopZhmqeQqULI1zRnPSs/t8DBBrNrsORUqf9fIo4Bpti+v6QiG1JF5iROE6iLh+idaYDI8JLKhKmH+2vNQNZCgOTSTgbH2GNBswnC0ZNnZj3iIfn0cy5H40DGsVIDXtzEIR4yizKsE6j6R6wYzIhRl+gMR1Q+HklSTCvMwNtoY1iiiZ+9dKSawCwVSElou2FefFSiOTVCyM+VAIOAMM8WB/EPgt6WvoMgbaiwd15aQGF1HhCBEzq7aEGZoWMeoAmxoEIfuCCdh8Bba44mLEX/ozrPEq1LqEKNCxEzkexpBYk34QWtUmio8oTNmMP1N7eHdRyQKrnqjgH4jXIHeIR3+N93F6DDBUg6D3/IG6B+7ao7Oszdx4onqRWlbBI3tkP/bg7S2McHOv9BuG6oSGs7feFuB52FqLwRcXpX2b9Ocr3cITTcbNbJkX+5uRhoRw5kfUGj63KXM7KPBCSrTfcpbq6ifNsU/LC0KHbosNYFORJDJabJuQYr3eg2U3VLp8MvAIvkLWOzeXidCli5oxndvojg7XFOsVe4jNVwtB+rOS8iUXGd7YWGKeYarJmL7Z+sZRGwvr4TbgATKXbHyMD+Arwo6PY/Deh1bBJV8JKhkSc7oUZapJVw89A9++hAkSlMM/xs2e8GxjVyFXNIUec8UcOPnj+WsTb+0udjcnz3bXP7hdvkuXoZA6oKqRW6sO5W8xkI5cEH8t8WRMkbEcHtd+Ou0au0AYZF7cm4VqBwIofbOYPzOkskyMzVfSW9LWtbVyhcKCeOE114OiQcg4/ISmusBB+4NiMXs189fWB3vfuGDfCIULJDeVAkbLkB2ZC4h7GQJa65L5s3FnJaInAOOhSNsW6jDQZ6g2Uykh+i7g1vaT49YPMXKdimyJno/lkff9wMq1iTyXcB32o7tvkzBh2joHtygiplCq1qMXq/9tMN0/cICMwAQ06wW/+Nu3PRxdrE1L8M+OT9bHv7CIkKm4h6i1wmkXFOKWOno0Jpaxy4TyjnrkQ7x947PcNf9caD3pSr5eyMcH5vjwDGCZtG/ia6S9cysCKq4j83KviRsWIOLqaAL95cUhGW3sBbTfXwTR+XzN4vDnfUQtRm1bDEG4ijjd/S76PTIrUZwDc1DuNuPa0riVnRV12PZb+TYKsgVTvKcpMdx0qJ5uk7twn6c6XBP1gxTVXClQqeNbzBnISufXT2EwIXoKXKWcygRjqOP6a2exzAeVN1HWka3l0/bdcrq8hbhCTp9kqfi1nUdymaj/Q9Ks/d3NvqaoL4fHh05vEX/Vn71qCBwe3CRm0sWZhSk/aGMpV4q9RCB3YklHDkr8vJeY8j98DkDq1CxhvIqL9WLqQKDmA8SBNbTYnb4hfItOJEsfqhRlEMMIa5dv3GXNuJwHDeLh8jyXgCyzq8FlJhoX9AefVEUH5iL4Tu3qo89kdU+bA/VtW+rLGcyu9jBzJUD7ET1DGX3tsJhwiy0+9GJc2vBGkTcmHF3tUA8C6Cvd+y/GUK6I9kM8lX+oYYigdDbMbnPdCLuj5p4NZUXa62ms3+qEWmLgsS0pwOeBWMPTjBHNq/rSu+5iF+bstGbolnL1GdXfnRh5YPpW/gwNIoz3BAzMIRS0oTHzbqZ/8LbpFgxmlPiyo8Li18a/rJhwOq6YkCwUpCjVXA8zER2IbKs7sJCpddJT4ez9CgcWMk1uzotYaMS2jqAnIx6hnKva4Uwrlq85xS5PV1+V+kjtKsv2I1nisd0vZBp07uVzUkiM8qiDb2h+7c+c6c+pAEkRqtsaw6cCQX3Ff5O8bUVs1uIqbSxQ3aLmjZbPsWScZ0+jw2/8zQyz9Ni+qpz0Lmuiip+X/9xhRKj+nj3z7O/0HhcinFQVaY+8W70isIEhnEplJeP3iNe8tqDIHKtxS2tdBrJm/GdP2iY7Q5Z92JA++yQPi47n4TTIKdjoEe0NWfl6qjMdgwp11ZbjyNA1Bue6B2M3y64FT0RHpkc69N9CA59rEJVmBxRaPXoClVAyrc9Z2hH6fPR4N6uKwQ0qQyUs5wnCXoLAzOHrthCBc4V+Kix8hOvcvqrK94BQUC1eK8UySzxl9RR/iCAAGzzcKLfHGllwM4mUilU7AWbdHuD+PPYTtWTVd/lPWHLDNyO8BW9wjl9O0tX0u0BPC0hU2C6dxm5fGSdARylNy4Rfm+bC7ZmYj20PMNx5mZDn9512Vw3X/TT6WRZvwT230loK76/hH6ol3GXJOLduqCzD4IybTUsxtd8qzD0VZLusSZPp+CqlBwGjIr1YxbnCn19tbwXYN/lg6njjfi3rsTMT47lAJ4ruaENIRWhNoQ4L8AX9fkWYrsuBVsf6cbCMlXhnagJmEqqPc/o1mV68F4+e7zph167Zrt28ajXx92VGya0kE8KKKO7LZ+jyvkPANtOouYmMlKcO8CiBZW4Kcuhcja/momCVmNStyiwkGQuorAIG/BZKhQaMM93vkCHiC1Q6h+n8A6uYYWi0B0UAAAAA" alt="파파쿡스 셰프 캐릭터" width="74" height="74"></div>
+      <div class="store-info">
+        <div class="store-kicker" id="storeKicker"></div>
+        <h1 class="store-title" id="storeTitle">파파쿡스 김밥</h1>
+        <div class="store-meta" id="storeMeta"></div>
+      </div>
+    </div>
+    <div class="store-pills">
+      <span class="pill">🕙 <span id="heroHours"></span></span>
+      <span class="pill warn">🚫 <span id="heroClosed"></span></span>
+      <span class="pill">🛵 <span id="heroDelivery"></span></span>
+    </div>
+    <a class="store-call" id="storeTel" href="tel:0539552345" aria-label="전화 주문 053-955-2345"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>053-955-2345 전화 주문</span></a>
+  </section>
+
+  <div class="event-wrap" id="eventWrap"></div>
+
+  <div class="order-area">
+    <div class="seg" role="tablist" aria-label="주문 방식">
+      <button type="button" id="segDelivery" class="on" role="tab" aria-selected="true"><span class="ico">🛵</span> 배달 주문</button>
+      <button type="button" id="segPickup" role="tab" aria-selected="false"><span class="ico">🥡</span> 포장 주문</button>
+    </div>
+    <p class="area-note" id="areaNote"></p>
+  </div>
+
+  <nav class="tabs" id="tabs" aria-label="메뉴 카테고리"></nav>
+
+  <main id="menuRoot"></main>
+
+  <footer class="footer" id="footer"></footer>
+</div>
+
+<button type="button" class="cart-bar" id="cartBar" aria-label="장바구니 보기">
+  <span class="cart-count" id="cartCount">0</span>
+  <span class="cb-label">장바구니 보기</span>
+  <span class="cb-price" id="cartBarPrice">0원</span>
+</button>
+
+<a class="fab-tel" id="fabTel" href="tel:0539552345" aria-label="전화 주문 053-955-2345"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></a>
+
+<div class="backdrop" id="backdrop"></div>
+
+<div class="sheet" id="optionSheet" role="dialog" aria-modal="true" aria-labelledby="optName">
+  <div class="sheet-grab"></div>
+  <div class="sheet-scroll" id="optScroll">
+    <div class="opt-head">
+      <div class="opt-name" id="optName"></div>
+      <div class="opt-desc" id="optDesc"></div>
+    </div>
+    <div class="qty-row">
+      <b>수량</b>
+      <div class="stepper">
+        <button type="button" id="optMinus" aria-label="수량 줄이기" disabled>−</button>
+        <span id="optQty" aria-live="polite">1</span>
+        <button type="button" id="optPlus" aria-label="수량 늘리기">+</button>
+      </div>
+    </div>
+    <div id="optGroups"></div>
+  </div>
+  <div class="sheet-footer opt-foot">
+    <div class="min-order" id="minOrderNote">배달 최소주문금액<b>14,000원</b></div>
+    <button type="button" class="btn-cta" id="optAddBtn">필수 옵션을 골라 주세요</button>
+  </div>
+</div>
+
+<div class="sheet" id="cartSheet" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+  <div class="sheet-grab"></div>
+  <div class="cart-head">
+    <h2 id="cartTitle">주문 내용</h2>
+    <span class="mode-tag" id="modeTag">배달</span>
+    <button type="button" class="close" id="cartClose" aria-label="주문 내용 닫기">✕</button>
+  </div>
+  <div class="cart-type">
+    <div class="type-switch" role="tablist" aria-label="주문 방식">
+      <button type="button" id="cartSegDelivery" class="on" role="tab" aria-selected="true">🛵 배달 주문</button>
+      <button type="button" id="cartSegPickup" role="tab" aria-selected="false">🥡 포장 주문</button>
+    </div>
+  </div>
+  <div class="sheet-scroll" id="cartScroll">
+    <div class="call-guide" id="callGuide">
+      <div class="cg-title">📞 아래 내용을 보시면서 편하게 전화 주세요!</div>
+      <p class="cg-body" id="callGuideBody"></p>
+    </div>
+    <div id="cartItems"></div>
+    <div id="orderDetail">
+      <div class="order-note" id="orderNote"></div>
+      <div class="free-meter" id="freeMeter" hidden></div>
+      <div class="total-row"><span class="tl">총 합계 금액</span><span class="tv" id="totalValue">0원</span></div>
+    </div>
+  </div>
+  <div class="cart-footer" id="cartFooter">
+    <a class="btn-call" id="telBtn" href="tel:0539552345" aria-label="전화 주문 053-955-2345"><span class="ph" aria-hidden="true">📞</span><span id="telBtnText">053-955-2345 전화로 주문하기</span></a>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<noscript><div style="padding:20px;text-align:center;font-size:14px">이 메뉴판은 자바스크립트가 필요해요. 가게로 전화(053-955-2345) 주문해 주세요.</div></noscript>
+
+<script>
+'use strict';
+/* ══════════════════════════════════════════════════════════════════
+   ✏️  STORE — 가게 정보 (전화·주소·영업시간·무료배달 기준)
+   ══════════════════════════════════════════════════════════════════ */
+const STORE = {
+  name: "파파쿡스 김밥",
+  kicker: "대구 북구 서변동 · 김밥 · 분식",
+  address: "대구광역시 북구 서변로 111, 1층",
+  phone: "053-955-2345",
+  hours: "월~토 07:10~19:50 (브레이크타임 15:00~16:00)",
+  deliveryHours: "배달 09:00~19:50",
+  closed: "매주 일요일 정기 휴무",
+  minOrder: 14000,          // 배달 최소주문금액
+  freeDelivery: 20000,      // 주문금액 20,000원 이상 무료배달
+  updatedAt: "2026.12.7",   // 원본 QR 메뉴판 기준일 (updatedAt 2026-12-07)
+  origin: "돼지고기(미국산), 꽃게(베트남산), 바지락(국내산), 쌀(국내산), 김치(중국산), 고춧가루(중국산)",
+};
+
+/* ══════════════════════════════════════════════════════════════════
+   📋 메뉴 데이터 — menu.haresel.com/s/papacooks/api/menu 원문 그대로
+   · CATEGORIES      : 카테고리 8개 (id·name·badge·note)
+   · CATEGORY_OPTIONS: 카테고리 전체에 걸리는 옵션 그룹 id
+   · OPTION_GROUPS   : 옵션 그룹 11개 (required·max·choices)
+   · MENU            : 메뉴 73개 (id·cat·name·price·note·options·art)
+   · 메뉴의 옵션 = CATEGORY_OPTIONS[cat] + MENU.options (원본과 같은 순서)
+   ══════════════════════════════════════════════════════════════════ */
+/* ── 카테고리 (순서·이름·배지·note 원문 그대로) ── */
+const CATEGORIES = [
+  {"id": "c-kimbap", "name": "김밥", "badge": "베스트", "note": ""},
+  {"id": "c-noodle", "name": "면류", "badge": "", "note": ""},
+  {"id": "c-snack", "name": "간식거리", "badge": "", "note": ""},
+  {"id": "c-rice", "name": "볶음밥/덮밥", "badge": "", "note": ""},
+  {"id": "c-stew", "name": "찌개/탕/비빔밥", "badge": "", "note": ""},
+  {"id": "c-cutlet", "name": "돈까스/함박", "badge": "", "note": ""},
+  {"id": "c-set", "name": "1인 정식 (밥 포함)", "badge": "인기", "note": ""},
+  {"id": "c-drink", "name": "마실거리", "badge": "", "note": ""},
+];
+
+/* ── 카테고리 전체에 걸리는 옵션 그룹 id ── */
+const CATEGORY_OPTIONS = {
+  "c-kimbap": ["g-69863781a7"],
+  "c-noodle": ["g-b295787e83"],
+  "c-snack": [],
+  "c-rice": [],
+  "c-stew": ["g-stew-add"],
+  "c-cutlet": ["g-cutlet-add"],
+  "c-set": [],
+  "c-drink": [],
+};
+
+/* ── 옵션 그룹 11개 (required·max·choices 원문 그대로) ── */
+const OPTION_GROUPS = {
+  "g-ramen-top": { id: "g-ramen-top", name: "라면 토핑", required: false, max: 3, choices: [{"id": "o-ramen-tteok", "name": "떡 추가", "price": 500}, {"id": "o-ramen-cheese", "name": "치즈 추가", "price": 500}, {"id": "o-4993ccc7c0", "name": "라면곱배기(2봉지)", "price": 3500}] },
+  "g-temp": { id: "g-temp", name: "온도", required: true, max: 2, choices: [{"id": "o-warm", "name": "따뜻하게(온)", "price": 0}, {"id": "o-cold", "name": "차갑게(냉)", "price": 0}] },
+  "g-tteok-add": { id: "g-tteok-add", name: "떡볶이류 추가", required: false, max: 9, choices: [{"id": "o-mozza", "name": "모짜렐라치즈 추가", "price": 1500}, {"id": "o-odeng", "name": "오뎅 추가", "price": 1000}, {"id": "o-tteok", "name": "떡 추가", "price": 1000}, {"id": "o-egg", "name": "삶은 달걀 1개", "price": 500}, {"id": "o-12a626b6bc", "name": "라면사리추가", "price": 1000}, {"id": "o-f7ec7c9167", "name": "우동사리추가", "price": 10000}, {"id": "o-cbb4c7d4e1", "name": "정식업그레이드(미니돈까스+밥조금+샐러드)", "price": 4000}, {"id": "o-080cede797", "name": "군만두4p+계란김밥", "price": 4500}, {"id": "o-cd6f7f1e0c", "name": "미니돈까스+계란김밥", "price": 4500}] },
+  "g-meat": { id: "g-meat", name: "덮밥류", required: false, max: 4, choices: [{"id": "o-meat", "name": "고기 추가", "price": 4000}, {"id": "o-7b4ab7092b", "name": "밥곱배기", "price": 1000}, {"id": "o-94b17f1db1", "name": "국물대신소우동(1/2)", "price": 3000}, {"id": "o-2949c21fc2", "name": "계란후라이", "price": 500}] },
+  "g-stew-add": { id: "g-stew-add", name: "추가", required: false, max: 3, choices: [{"id": "o-gonggi", "name": "공깃밥", "price": 1000}, {"id": "o-fried-egg", "name": "계란후라이", "price": 500}, {"id": "o-d29c976349", "name": "찌개양많이(배달/포장)", "price": 1500}] },
+  "g-b295787e83": { id: "g-b295787e83", name: "면류 사이드 추가", required: false, max: 4, choices: [{"id": "o-9bb38b258c", "name": "정식업그레이드(미니돈까스+밥조금+샐러드)", "price": 4000}, {"id": "o-b31e498c01", "name": "군만두4p+계란김밥", "price": 4500}, {"id": "o-5b885c784f", "name": "미니돈까스+계란김밥", "price": 4500}, {"id": "o-b322f45c79", "name": "곱배기", "price": 1000}] },
+  "g-cutlet-add": { id: "g-cutlet-add", name: "추가", required: false, max: 2, choices: [{"id": "o-cutlet", "name": "돈까스 1장 추가", "price": 5000}, {"id": "o-udon", "name": "국물 대신 소우동(1/2)", "price": 3000}] },
+  "g-69863781a7": { id: "g-69863781a7", name: "김밥류", required: false, max: 1, choices: [{"id": "o-2039d01b78", "name": "단무지빼고", "price": 0}, {"id": "o-cc2655d465", "name": "김밥만 주문시 국물은 제공되지 않습니다", "price": 0}, {"id": "o-f36e4e5105", "name": "국물이 꼭 필요하시면 체크해 주세요(용기값)", "price": 300}] },
+  "g-f474df3c08": { id: "g-f474df3c08", name: "떡만두국추가", required: false, max: 2, choices: [{"id": "o-8c71524c9f", "name": "떡국떡추가", "price": 1000}, {"id": "o-ea608aad37", "name": "만두2개추가", "price": 1000}] },
+  "g-46faae5a41": { id: "g-46faae5a41", name: "식사류", required: false, max: 5, choices: [{"id": "o-a635310f08", "name": "밥곱배기", "price": 1500}, {"id": "o-4d9b63d943", "name": "미니함박추가", "price": 3000}, {"id": "o-522883f177", "name": "미니돈까스추가", "price": 3000}, {"id": "o-90f28b28ba", "name": "프랑크소세지추가", "price": 2500}, {"id": "o-e2ef4cbb69", "name": "국물대신소우동(1/2)", "price": 3000}] },
+  "g-2699f52e96": { id: "g-2699f52e96", name: "우동류", required: false, max: 1, choices: [{"id": "o-b2a37783e5", "name": "고춧가루 빼주세요", "price": 0}] },
+};
+
+/* ── 메뉴 73개 (API items 순서·가격·note·옵션 참조 그대로) ── */
+const MENU = [
+  {"id": "m-fd587b8b09", "cat": "c-kimbap", "name": "파파스 김밥", "price": 3000, "note": "", "art": "kimbap", "options": []},
+  {"id": "m-8e691b8a14", "cat": "c-kimbap", "name": "참치마요김밥", "price": 4500, "note": "", "art": "kimbap_tuna", "options": []},
+  {"id": "m-a542c099ca", "cat": "c-kimbap", "name": "치즈소세지만김밥", "price": 4500, "note": "", "art": "kimbap_cheese", "options": []},
+  {"id": "m-bac75a6a3f", "cat": "c-kimbap", "name": "체다치즈김밥", "price": 4500, "note": "", "art": "kimbap_cheese", "options": []},
+  {"id": "m-e32b04f5c0", "cat": "c-kimbap", "name": "리얼돈까스김밥", "price": 5000, "note": "", "art": "kimbap_donkatsu", "options": []},
+  {"id": "m-edf0499fc6", "cat": "c-kimbap", "name": "갈비맛불고기김밥", "price": 5000, "note": "", "art": "kimbap_bulgogi", "options": []},
+  {"id": "m-ae44e7e933", "cat": "c-kimbap", "name": "불꽃제육김밥", "price": 5000, "note": "", "art": "kimbap_spicy", "options": []},
+  {"id": "m-5b92883c23", "cat": "c-kimbap", "name": "땡초마약김밥", "price": 4500, "note": "", "art": "kimbap_pepper", "options": []},
+  {"id": "m-269ab57a96", "cat": "c-kimbap", "name": "진미김밥", "price": 5000, "note": "", "art": "kimbap_jinmi", "options": []},
+  {"id": "m-af9b75b5e6", "cat": "c-noodle", "name": "라면", "price": 4500, "note": "떡 또는 치즈 추가 +500원", "art": "ramen", "options": ["g-ramen-top"]},
+  {"id": "m-da668c4c28", "cat": "c-noodle", "name": "짬뽕라면", "price": 6000, "note": "떡 또는 치즈 추가 +500원", "art": "ramen_spicy", "options": ["g-ramen-top"]},
+  {"id": "m-0c398d09f2", "cat": "c-noodle", "name": "김치오뎅라면", "price": 6000, "note": "떡 또는 치즈 추가 +500원", "art": "ramen_kimchi", "options": ["g-ramen-top"]},
+  {"id": "m-87b22b4ffb", "cat": "c-noodle", "name": "유부우동", "price": 5500, "note": "", "art": "udon", "options": ["g-2699f52e96"]},
+  {"id": "m-7cabd15c31", "cat": "c-noodle", "name": "어묵우동", "price": 6500, "note": "", "art": "udon", "options": ["g-2699f52e96"]},
+  {"id": "m-4af6e027a3", "cat": "c-noodle", "name": "얼큰어묵우동", "price": 6500, "note": "", "art": "udon_spicy", "options": []},
+  {"id": "m-af849c9e9e", "cat": "c-noodle", "name": "쫄면", "price": 7000, "note": "", "art": "jjolmyeon", "options": []},
+  {"id": "m-0ddf44e1ff", "cat": "c-noodle", "name": "쫄박면", "price": 10000, "note": "함박 토핑", "art": "jjolmyeon", "options": []},
+  {"id": "m-12f654a35c", "cat": "c-noodle", "name": "쫄불면", "price": 10000, "note": "불고기 토핑", "art": "jjolmyeon", "options": []},
+  {"id": "m-f967632a0d", "cat": "c-noodle", "name": "잔치국수", "price": 6000, "note": "냉/온", "art": "guksu", "options": ["g-temp"]},
+  {"id": "m-cb098407ab", "cat": "c-noodle", "name": "비빔국수", "price": 7500, "note": "", "art": "bibimguksu", "options": []},
+  {"id": "m-e97b8d8b30", "cat": "c-noodle", "name": "해물칼국수", "price": 7500, "note": "", "art": "kalguksu", "options": []},
+  {"id": "m-ae5a51e389", "cat": "c-noodle", "name": "해물수제비", "price": 7500, "note": "", "art": "sujebi", "options": []},
+  {"id": "m-21bdaaba62", "cat": "c-noodle", "name": "김치얼큰칼국수", "price": 8000, "note": "", "art": "kalguksu_spicy", "options": []},
+  {"id": "m-0c3ada4b04", "cat": "c-noodle", "name": "김치얼큰수제비", "price": 8000, "note": "", "art": "sujebi_spicy", "options": []},
+  {"id": "m-7170a8463c", "cat": "c-noodle", "name": "떡국", "price": 7000, "note": "", "art": "tteokguk", "options": ["g-f474df3c08"]},
+  {"id": "m-ab1b2fcd75", "cat": "c-noodle", "name": "떡만둣국", "price": 7000, "note": "", "art": "tteokguk_mandu", "options": ["g-f474df3c08"]},
+  {"id": "m-33bc25b893", "cat": "c-snack", "name": "찐만두", "price": 6000, "note": "", "art": "mandu_steamed", "options": []},
+  {"id": "m-85ae1e6031", "cat": "c-snack", "name": "군만두", "price": 6000, "note": "", "art": "mandu_fried", "options": []},
+  {"id": "m-90b4244c34", "cat": "c-snack", "name": "야채비빔군만두", "price": 7000, "note": "", "art": "mandu_fried", "options": []},
+  {"id": "m-695a70bc89", "cat": "c-snack", "name": "눈물떡볶이", "price": 6000, "note": "", "art": "tteokbokki_spicy", "options": ["g-tteok-add"]},
+  {"id": "m-ec973169c0", "cat": "c-snack", "name": "즉석떡볶이", "price": 6000, "note": "", "art": "tteokbokki", "options": ["g-tteok-add"]},
+  {"id": "m-a1040fd9cd", "cat": "c-snack", "name": "우볶이", "price": 6500, "note": "", "art": "tteokbokki", "options": ["g-tteok-add"]},
+  {"id": "m-dd4ec975a2", "cat": "c-snack", "name": "라볶이", "price": 6500, "note": "", "art": "rabokki", "options": ["g-tteok-add"]},
+  {"id": "m-c94754937d", "cat": "c-snack", "name": "돈김떡", "price": 10500, "note": "돈가스 + 김밥 + 떡볶이", "art": "combo", "options": []},
+  {"id": "m-4ed7526152", "cat": "c-snack", "name": "쫄김만", "price": 11500, "note": "쫄면 + 김밥 + 만두", "art": "combo", "options": []},
+  {"id": "m-d568fc7541", "cat": "c-snack", "name": "김만떡", "price": 10500, "note": "군만두 + 김밥 + 떡볶이", "art": "combo", "options": []},
+  {"id": "m-f74dad6afe", "cat": "c-rice", "name": "불꽃제육 덮밥", "price": 8500, "note": "", "art": "deopbap_spicy", "options": ["g-meat"]},
+  {"id": "m-6871f8c186", "cat": "c-rice", "name": "숯불불고기 덮밥", "price": 8500, "note": "고기 추가 +4,000원", "art": "deopbap", "options": ["g-meat"]},
+  {"id": "m-46e6c377d5", "cat": "c-rice", "name": "돈까스 덮밥", "price": 8000, "note": "", "art": "cutlet_rice", "options": ["g-46faae5a41"]},
+  {"id": "m-ac386ad716", "cat": "c-rice", "name": "야채볶음밥", "price": 8000, "note": "", "art": "fried_rice", "options": ["g-46faae5a41"]},
+  {"id": "m-9cae17e033", "cat": "c-rice", "name": "돈까스야채볶음밥", "price": 9500, "note": "", "art": "cutlet_rice", "options": ["g-46faae5a41"]},
+  {"id": "m-81dd1a5664", "cat": "c-rice", "name": "소세지야채볶음밥", "price": 9500, "note": "", "art": "fried_rice", "options": ["g-46faae5a41"]},
+  {"id": "m-81c90c6a91", "cat": "c-rice", "name": "오므라이스", "price": 8000, "note": "", "art": "omurice", "options": ["g-46faae5a41"]},
+  {"id": "m-caae7c21db", "cat": "c-rice", "name": "소세지오므라이스", "price": 9500, "note": "", "art": "omurice", "options": ["g-46faae5a41"]},
+  {"id": "m-0c235f0b38", "cat": "c-rice", "name": "함박오므라이스", "price": 9500, "note": "", "art": "omurice", "options": ["g-46faae5a41"]},
+  {"id": "m-b421ed9a89", "cat": "c-rice", "name": "돈까스오므라이스", "price": 9500, "note": "", "art": "cutlet_rice", "options": ["g-46faae5a41"]},
+  {"id": "m-9397e9ad0c", "cat": "c-rice", "name": "베이컨김치볶음밥", "price": 8000, "note": "", "art": "fried_rice_kimchi", "options": ["g-46faae5a41"]},
+  {"id": "m-b08a977464", "cat": "c-rice", "name": "낙지볶음밥", "price": 8000, "note": "", "art": "fried_rice_spicy", "options": ["g-46faae5a41"]},
+  {"id": "m-fcde3456e9", "cat": "c-rice", "name": "모짜렐라김치볶음밥", "price": 9000, "note": "", "art": "fried_rice_kimchi", "options": ["g-46faae5a41"]},
+  {"id": "m-79fe5260fa", "cat": "c-rice", "name": "모짜렐라낙지볶음밥", "price": 9000, "note": "", "art": "fried_rice_spicy", "options": ["g-46faae5a41"]},
+  {"id": "m-fdea520ba6", "cat": "c-stew", "name": "차돌된장찌개", "price": 8000, "note": "", "art": "jjigae_doenjang", "options": []},
+  {"id": "m-0864f5ec11", "cat": "c-stew", "name": "차돌된장찌개 + 비빔밥", "price": 9500, "note": "", "art": "stew_bibimbap", "options": []},
+  {"id": "m-cff651a436", "cat": "c-stew", "name": "순두부찌개", "price": 8000, "note": "", "art": "jjigae_sundubu", "options": []},
+  {"id": "m-efc2a3e603", "cat": "c-stew", "name": "순두부찌개 + 비빔밥", "price": 9500, "note": "", "art": "stew_bibimbap", "options": []},
+  {"id": "m-b63c2bb59c", "cat": "c-stew", "name": "참치김치찌개", "price": 8000, "note": "", "art": "jjigae_kimchi", "options": []},
+  {"id": "m-d7e32f4b19", "cat": "c-stew", "name": "참치김치찌개 + 비빔밥", "price": 9500, "note": "", "art": "stew_bibimbap", "options": []},
+  {"id": "m-f4cf2347c2", "cat": "c-stew", "name": "돼지김치찌개", "price": 8000, "note": "", "art": "jjigae_kimchi", "options": []},
+  {"id": "m-adc836dba0", "cat": "c-stew", "name": "돼지김치찌개 + 비빔밥", "price": 9500, "note": "", "art": "stew_bibimbap", "options": []},
+  {"id": "m-b509994cff", "cat": "c-stew", "name": "육개장", "price": 9000, "note": "", "art": "yukgaejang", "options": []},
+  {"id": "m-bb66d29d7f", "cat": "c-stew", "name": "북어콩나물국", "price": 8000, "note": "", "art": "kongnamul", "options": []},
+  {"id": "m-f0ad6c88ba", "cat": "c-cutlet", "name": "순살돈까스", "price": 8500, "note": "", "art": "cutlet", "options": []},
+  {"id": "m-e35eb43dfb", "cat": "c-cutlet", "name": "매콤순살돈까스", "price": 9000, "note": "", "art": "cutlet_spicy", "options": []},
+  {"id": "m-16bdfbc1c1", "cat": "c-cutlet", "name": "함박스테이크", "price": 8500, "note": "", "art": "hambak", "options": []},
+  {"id": "m-1eaec7be2f", "cat": "c-cutlet", "name": "치즈돈까스", "price": 9000, "note": "", "art": "cutlet_cheese", "options": []},
+  {"id": "m-9d46842462", "cat": "c-cutlet", "name": "고구마치즈돈까스", "price": 9000, "note": "", "art": "cutlet_sweetpotato", "options": []},
+  {"id": "m-683d168532", "cat": "c-set", "name": "쫄면정식", "price": 11000, "note": "쫄면 + 꼬마돈까스", "art": "set_jjol", "options": ["g-b295787e83"]},
+  {"id": "m-2de94266ac", "cat": "c-set", "name": "라면정식", "price": 9500, "note": "라면 + 꼬마돈까스", "art": "set_ramen", "options": ["g-ramen-top", "g-b295787e83"]},
+  {"id": "m-7d49519841", "cat": "c-set", "name": "떡볶이정식", "price": 10000, "note": "떡볶이 + 꼬마돈까스", "art": "set_tteok", "options": ["g-tteok-add"]},
+  {"id": "m-00be5ffa9f", "cat": "c-set", "name": "우동정식", "price": 9500, "note": "우동 + 꼬마돈까스", "art": "set_udon", "options": ["g-b295787e83", "g-2699f52e96"]},
+  {"id": "m-589c39c6e5", "cat": "c-drink", "name": "콜라/스프라이트 245ml", "price": 1000, "note": "", "art": "drink_can", "options": []},
+  {"id": "m-f19cc6a724", "cat": "c-drink", "name": "웰치스 포도 355ml", "price": 1500, "note": "", "art": "drink_grape", "options": []},
+  {"id": "m-9867e6e5ea", "cat": "c-drink", "name": "콜라/스프라이트 500ml", "price": 2000, "note": "", "art": "drink_bottle", "options": []},
+  {"id": "m-02b7a807cc", "cat": "c-drink", "name": "콜라/스프라이트 1.25L", "price": 3000, "note": "", "art": "drink_large", "options": []},
+];
+
+
+/* ══════════════════════════════════════════════════════════════════
+   🎨 음식 일러스트 (외부 이미지 없이 SVG로 그린 썸네일)
+   ══════════════════════════════════════════════════════════════════ */
+const ART = {};
+(function(){
+  const svgWrap = (inner) => '<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">' + inner + '</svg>';
+  function bg(p, c1, c2){
+    return '<defs><linearGradient id="' + p + '-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="' + c1 + '"/><stop offset="1" stop-color="' + c2 + '"/></linearGradient></defs>' +
+      '<rect width="120" height="120" fill="url(#' + p + '-bg)"/>' +
+      '<circle cx="102" cy="16" r="30" fill="#FFFFFF" opacity=".35"/>' +
+      '<circle cx="8" cy="106" r="24" fill="#FFFFFF" opacity=".42"/>';
+  }
+  function steam(){
+    return '<g fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" opacity=".9">' +
+      '<path d="M42 32c-4-5 4-8 0-13"/><path d="M60 27c-4-5 4-8 0-13"/><path d="M78 32c-4-5 4-8 0-13"/></g>';
+  }
+
+  /* ── 소스·토핑 작은 조각들 ── */
+  function topEgg(x, y, k){
+    return '<g transform="translate(' + x + ' ' + y + ') scale(' + (k || 1) + ')">' +
+      '<ellipse rx="9" ry="6.2" fill="#FFFFFF"/><ellipse cx=".8" cy=".2" rx="4.6" ry="3.1" fill="#F6B81E"/></g>';
+  }
+  function topOnion(x, y, k){
+    return '<g transform="translate(' + x + ' ' + y + ') scale(' + (k || 1) + ')">' +
+      '<circle cx="0" cy="0" r="2.4" fill="#7CCB6A"/><circle cx="5" cy="2.2" r="2" fill="#A6DD93"/>' +
+      '<circle cx="-5" cy="2.6" r="1.9" fill="#5FBF52"/><circle cx="1.6" cy="-3.2" r="1.8" fill="#8FD67E"/></g>';
+  }
+  function topNaruto(x, y, k){
+    return '<g transform="translate(' + x + ' ' + y + ') scale(' + (k || 1) + ')"><circle r="6" fill="#FFFFFF"/><path d="M-2.6 -1.6a3.6 3.6 0 1 1 4.8 4.4" stroke="#F47C9B" stroke-width="1.9" fill="none" stroke-linecap="round"/></g>';
+  }
+  function topFishcake(x, y, k){
+    return '<g transform="translate(' + x + ' ' + y + ') scale(' + (k || 1) + ') rotate(-8)"><rect x="-8" y="-4.6" width="16" height="9.2" rx="3" fill="#F5D9A0" stroke="#D9B06A" stroke-width="1.2"/><path d="M-4 -1.4h8M-4 1.4h6" stroke="#D9B06A" stroke-width="1.4" stroke-linecap="round"/></g>';
+  }
+  function topKimchi(x, y, k){
+    return '<g transform="translate(' + x + ' ' + y + ') scale(' + (k || 1) + ')">' +
+      '<path d="M-9 0c2-6 7-8 11-6l3 5c-4 5-10 5-14 1Z" fill="#E2522E"/>' +
+      '<path d="M2 -4c4-3 9-1 10 3-3 3-8 2-10-3Z" fill="#F6845B"/>' +
+      '<rect x="-4" y="-2" width="6" height="2" rx="1" fill="#B83A1B"/></g>';
+  }
+  function topChili(x, y, k){
+    return '<g transform="translate(' + x + ' ' + y + ') scale(' + (k || 1) + ')"><path d="M-9 1c5-5 12-6 19-1-5 4-13 5-19 1Z" fill="#E03131"/><path d="M10 -2l4-3" stroke="#2F8F46" stroke-width="2.4" stroke-linecap="round"/></g>';
+  }
+  function topSeaweed(x, y, k){
+    return '<g transform="translate(' + x + ' ' + y + ') scale(' + (k || 1) + ') rotate(-16)"><rect x="-7" y="-1.4" width="14" height="2.8" rx="1.2" fill="#1E3A2C"/><rect x="-3" y="-4" width="14" height="2.8" rx="1.2" fill="#274A38"/><rect x="-8" y="2" width="12" height="2.6" rx="1.2" fill="#1E3A2C"/></g>';
+  }
+  function topEggstrip(x, y, k){
+    return '<g transform="translate(' + x + ' ' + y + ') scale(' + (k || 1) + ') rotate(-14)"><rect x="-7" y="-2.6" width="14" height="2.8" rx="1.2" fill="#F6C445"/><rect x="-5" y="1" width="13" height="2.8" rx="1.2" fill="#FFE07A"/></g>';
+  }
+  function topZucchini(x, y, k){
+    return '<g transform="translate(' + x + ' ' + y + ') scale(' + (k || 1) + ')"><rect x="-7" y="-2.4" width="14" height="4.8" rx="2.4" fill="#6BBF59" transform="rotate(-12)"/><rect x="-4" y="1.6" width="12" height="4.4" rx="2.2" fill="#8ED27E" transform="rotate(10)"/></g>';
+  }
+  function topCarrot(x, y, k){
+    return '<g transform="translate(' + x + ' ' + y + ') scale(' + (k || 1) + ')"><rect x="-6" y="-2.2" width="12" height="4.4" rx="1.6" fill="#F59E0B" transform="rotate(-16)"/><rect x="-4" y="1.6" width="9" height="4" rx="1.6" fill="#FBBF24" transform="rotate(14)"/></g>';
+  }
+  function topCucumber(x, y, k){
+    return '<g transform="translate(' + x + ' ' + y + ') scale(' + (k || 1) + ')"><rect x="-8" y="-1.8" width="16" height="3.6" rx="1.8" fill="#4CAF50" transform="rotate(-14)"/><rect x="-6" y="2" width="15" height="3.4" rx="1.7" fill="#7CCB6A" transform="rotate(12)"/><rect x="-4" y="-4.4" width="13" height="3.2" rx="1.6" fill="#A5D66F" transform="rotate(-4)"/></g>';
+  }
+  function topClam(x, y, k){
+    return '<g transform="translate(' + x + ' ' + y + ') scale(' + (k || 1) + ')"><circle r="4.6" fill="#F3E3C4" stroke="#C9A976" stroke-width="1.3"/><path d="M-3 0c2-2 4-2 6 0" stroke="#C9A976" stroke-width="1.2" fill="none" stroke-linecap="round"/></g>';
+  }
+  function topMandu(x, y, k){
+    return '<g transform="translate(' + x + ' ' + y + ') scale(' + (k || 1) + ')">' +
+      '<path d="M-12 2c0-6 5-10 12-10s12 4 12 10c-3 4-21 4-24 0Z" fill="#FFF7E6" stroke="#E0C8A0" stroke-width="1.4"/>' +
+      '<path d="M-6 -4c0 3 0 5 1 8M0 -6c0 3 0 6 1 9M6 -4c0 3-1 5-2 8" stroke="#E0C8A0" stroke-width="1.3" fill="none" stroke-linecap="round"/></g>';
+  }
+  function topYolk(x, y, k){
+    return '<g transform="translate(' + x + ' ' + y + ') scale(' + (k || 1) + ')"><ellipse rx="8" ry="5.6" fill="#FFFBEF"/><circle cx=".5" cy=".4" r="3.8" fill="#F6B81E"/></g>';
+  }
+  function topSprout(x, y, k){
+    return '<g transform="translate(' + x + ' ' + y + ') scale(' + (k || 1) + ')">' +
+      '<path d="M-9 3c3-5 7-7 11-7M-4 4c2-5 6-8 10-9M2 4c2-5 5-7 9-8" stroke="#F2E3AE" stroke-width="2.4" fill="none" stroke-linecap="round"/>' +
+      '<circle cx="-9" cy="3" r="2.2" fill="#F6C445"/><circle cx="11" cy="-5" r="2" fill="#F6C445"/><circle cx="6" cy="4" r="2" fill="#F6C445"/></g>';
+  }
+  function topMeat(x, y, k){
+    return '<g transform="translate(' + x + ' ' + y + ') scale(' + (k || 1) + ')"><rect x="-8" y="-2.8" width="16" height="5.6" rx="2.4" fill="#8D4A26" transform="rotate(-10)"/><rect x="-5" y="1.4" width="13" height="5" rx="2.2" fill="#B46530" transform="rotate(12)"/></g>';
+  }
+  function topTofu(x, y, k){
+    return '<g transform="translate(' + x + ' ' + y + ') scale(' + (k || 1) + ')"><rect x="-6" y="-4" width="12" height="8" rx="2" fill="#FFFDF4" stroke="#E4DCC8" stroke-width="1"/><rect x="-4" y="-2" width="5" height="2" rx="1" fill="#FFFFFF"/></g>';
+  }
+
+  /* ── 김밥 ── */
+  const KB_FILLS = {
+    kimbap:         ["#F6C445", "#F48FB1", "#F59E0B", "#65A30D"],
+    kimbap_tuna:    ["#F8BBD0", "#F6C445", "#65A30D", "#FCE4EC"],
+    kimbap_cheese:  ["#FACC15", "#FDE68A", "#F6C445", "#FDE047"],
+    kimbap_donkatsu:["#B06A2E", "#D99B55", "#65A30D", "#F6C445"],
+    kimbap_bulgogi: ["#8D4A26", "#B46530", "#65A30D", "#F6C445"],
+    kimbap_spicy:   ["#DC2626", "#F87171", "#F6C445", "#65A30D"],
+    kimbap_pepper:  ["#16A34A", "#22C55E", "#DC2626", "#F6C445"],
+    kimbap_jinmi:   ["#A16207", "#CA8A04", "#92400E", "#F6C445"]
+  };
+  function kimbapSlice(cx, cy, k, f){
+    return '<g transform="translate(' + cx + ' ' + cy + ') scale(' + k + ')">' +
+      '<ellipse cx="1" cy="24" rx="26" ry="6" fill="#2F5D3A" opacity=".16"/>' +
+      '<circle r="27" fill="#172F24"/>' +
+      '<circle r="25.6" fill="#244534"/>' +
+      '<path d="M-21 -8A23 23 0 0 1 -7 -22" stroke="#4E7A62" stroke-width="2.4" fill="none" stroke-linecap="round" opacity=".8"/>' +
+      '<circle r="22.2" fill="#FFFCF1"/>' +
+      '<g fill="#EDE5D0"><circle cx="-14" cy="-10" r="1.3"/><circle cx="13" cy="-12" r="1.2"/><circle cx="-16" cy="10" r="1.2"/><circle cx="15" cy="13" r="1.3"/><circle cx="0" cy="-18" r="1.2"/><circle cx="2" cy="17" r="1.2"/></g>' +
+      '<rect x="-10" y="-14" width="6.2" height="27" rx="2.2" fill="' + f[0] + '" transform="rotate(-7)"/>' +
+      '<rect x="0.4" y="-15" width="6.2" height="28" rx="2.2" fill="' + f[1] + '" transform="rotate(6)"/>' +
+      '<rect x="-13.5" y="2.5" width="9" height="8" rx="2.2" fill="' + f[2] + '" transform="rotate(-18)"/>' +
+      '<rect x="6" y="3.5" width="8" height="8" rx="2.2" fill="' + f[3] + '" transform="rotate(16)"/>' +
+      '<path d="M-19 -3A19.5 19.5 0 0 1 -4 -19" stroke="#FFFFFF" stroke-width="1.6" fill="none" stroke-linecap="round" opacity=".5"/>' +
+    '</g>';
+  }
+  function kimbapArt(p, key){
+    const f = KB_FILLS[key];
+    let s = bg(p, "#F4FBF3", "#D5EDD8");
+    s += '<ellipse cx="60" cy="101" rx="46" ry="8" fill="#4E7A58" opacity=".16"/>';
+    s += '<ellipse cx="60" cy="90" rx="47" ry="16" fill="#FFFFFF"/>';
+    s += '<ellipse cx="60" cy="88" rx="41" ry="12" fill="#F4F7F2"/>';
+    s += kimbapSlice(85, 66, 0.7, f);
+    s += kimbapSlice(45, 64, 1, f);
+    return svgWrap(s);
+  }
+  Object.keys(KB_FILLS).forEach(function(key, i){
+    ART[key] = kimbapArt('kb' + i, key);
+  });
+
+  /* ── 국물·면 요리 공통 그릇 ── */
+  function noodleSoup(p, o){
+    let s = bg(p, o.bg1, o.bg2);
+    if(o.steam !== false) s += steam();
+    s += '<ellipse cx="60" cy="104" rx="43" ry="6" fill="#7A4A22" opacity=".2"/>';
+    s += '<path d="M15 62h90c-1.5 21-16 34-45 34S16.5 83 15 62Z" fill="' + (o.body || "#FFFFFF") + '"/>';
+    s += '<path d="M21 72c4 15 15 23 39 23s35-8 39-23" fill="none" stroke="' + (o.stripe || "#ECE4D8") + '" stroke-width="2" opacity=".7"/>';
+    s += '<ellipse cx="60" cy="62" rx="45" ry="13" fill="' + (o.rim || "#F4EFE6") + '"/>';
+    s += '<ellipse cx="60" cy="62" rx="40" ry="10.5" fill="' + o.broth + '"/>';
+    s += '<ellipse cx="46" cy="58" rx="13" ry="2.6" fill="#FFFFFF" opacity=".28"/>';
+    if(o.noodle === "thin"){
+      s += '<g fill="none" stroke="#FDE68A" stroke-width="3.4" stroke-linecap="round">' +
+        '<path d="M26 63c5-4 9 4 14 0s9-4 14 0 9 4 14 0 9-4 14 0 9 4 14 0"/>' +
+        '<path d="M24 67c5-4 9 4 14 0s9-4 14 0 9 4 14 0 9-4 14 0 9 4 14 0"/></g>';
+    } else if(o.noodle === "thick"){
+      s += '<g fill="none" stroke="#FFFDF2" stroke-width="5.2" stroke-linecap="round">' +
+        '<path d="M26 63c6-4 11 4 17 0s11-4 17 0 11 4 17 0 10-4 16 0"/>' +
+        '<path d="M28 67.4c6-4 11 4 17 0s11-4 17 0 11 4 17 0 10-4 14 0"/></g>' +
+        '<g fill="none" stroke="#E8D9B8" stroke-width="1.2" stroke-linecap="round" opacity=".7"><path d="M31 60.6c4-2 7 2 11 0"/><path d="M66 66.4c4-2 7 2 11 0"/></g>';
+    } else if(o.noodle === "flake"){
+      s += '<g fill="#FFFDF2" stroke="#E8DCC4" stroke-width="1.2">' +
+        '<ellipse cx="36" cy="60" rx="8" ry="4" transform="rotate(-12 36 60)"/>' +
+        '<ellipse cx="54" cy="64" rx="8.6" ry="4.2" transform="rotate(8 54 64)"/>' +
+        '<ellipse cx="72" cy="59" rx="8" ry="4" transform="rotate(-8 72 59)"/>' +
+        '<ellipse cx="86" cy="65" rx="7" ry="3.8" transform="rotate(12 86 65)"/></g>';
+    } else if(o.noodle === "ricecake"){
+      s += '<g fill="#FFFFFF" stroke="#E6DDC9" stroke-width="1.2">' +
+        '<ellipse cx="38" cy="60" rx="8" ry="3.8" transform="rotate(-14 38 60)"/>' +
+        '<ellipse cx="56" cy="64" rx="8.4" ry="4" transform="rotate(6 56 64)"/>' +
+        '<ellipse cx="74" cy="59" rx="8" ry="3.8" transform="rotate(-10 74 59)"/>' +
+        '<ellipse cx="86" cy="65" rx="6.6" ry="3.4" transform="rotate(14 86 65)"/></g>';
+    }
+    if(o.sauceCoat) s += '<ellipse cx="60" cy="62" rx="36" ry="8.2" fill="#E23D28" opacity=".32"/>';
+    (o.tops || []).forEach(function(t){ s += t; });
+    return svgWrap(s);
+  }
+
+  ART.ramen = noodleSoup("rm", { bg1:"#FFF8E8", bg2:"#FFE0B0", broth:"#F26B1D", noodle:"thin",
+    tops:[topEgg(36, 56, 0.9), topOnion(82, 60, 0.95), topSeaweed(62, 69, 0.75)] });
+  ART.ramen_spicy = noodleSoup("rs", { bg1:"#FFEFE6", bg2:"#FFC9B5", broth:"#D8411C", noodle:"thin",
+    tops:[topChili(42, 66, 0.9), topKimchi(68, 69, 0.72), topOnion(84, 58, 0.85), topEgg(38, 55, 0.78)] });
+  ART.ramen_kimchi = noodleSoup("rk", { bg1:"#FFF1E5", bg2:"#FFD2BA", broth:"#E85A24", noodle:"thin",
+    tops:[topKimchi(42, 66, 0.85), topFishcake(70, 57, 0.85), topOnion(86, 65, 0.8), topEgg(48, 55, 0.78)] });
+  ART.udon = noodleSoup("ud", { bg1:"#FBF8EC", bg2:"#EADBB4", broth:"#EFDFAF", noodle:"thick",
+    tops:[topNaruto(42, 57, 0.95), topOnion(78, 60, 0.9), topFishcake(66, 68, 0.78)] });
+  ART.udon_spicy = noodleSoup("us", { bg1:"#FFEFE5", bg2:"#FFCBB6", broth:"#E2552B", noodle:"thick",
+    tops:[topNaruto(40, 57, 0.9), topChili(72, 66, 0.85), topOnion(84, 59, 0.8)] });
+  ART.jjolmyeon = noodleSoup("jm", { bg1:"#FFF1EA", bg2:"#FFD3C4", broth:"#E23D28", noodle:"thick",
+    tops:[topCucumber(44, 58, 0.9), topEgg(76, 60, 0.85), topOnion(88, 67, 0.7)] });
+  ART.guksu = noodleSoup("gk", { bg1:"#FFFAEE", bg2:"#FFE7C4", broth:"#F3E0B0", noodle:"thin",
+    tops:[topZucchini(42, 59, 0.9), topEggstrip(70, 56, 0.85), topSeaweed(64, 69, 0.78), topOnion(85, 64, 0.7)] });
+  ART.bibimguksu = noodleSoup("bg", { bg1:"#FFF0E8", bg2:"#FFD0BE", broth:"#E23D28", noodle:"thin", sauceCoat:true,
+    tops:[topCucumber(44, 58, 0.9), topEgg(74, 60, 0.85), topOnion(88, 67, 0.7)] });
+  ART.kalguksu = noodleSoup("kg", { bg1:"#FFFAEC", bg2:"#F5E0B8", broth:"#EED7A2", noodle:"thick",
+    tops:[topClam(38, 60, 0.9), topClam(84, 64, 0.85), topZucchini(58, 57, 0.82), topCarrot(68, 68, 0.78), topOnion(90, 58, 0.6)] });
+  ART.sujebi = noodleSoup("sj", { bg1:"#FFFAEC", bg2:"#F5E0B8", broth:"#EED7A2", noodle:"flake",
+    tops:[topClam(40, 58, 0.9), topZucchini(66, 68, 0.78), topOnion(84, 58, 0.8), topCarrot(86, 67, 0.7)] });
+  ART.kalguksu_spicy = noodleSoup("ks", { bg1:"#FFEFE5", bg2:"#FFC9B2", broth:"#E0642E", noodle:"thick",
+    tops:[topKimchi(42, 64, 0.82), topZucchini(66, 57, 0.82), topChili(82, 66, 0.78), topOnion(89, 58, 0.6)] });
+  ART.sujebi_spicy = noodleSoup("ss", { bg1:"#FFEFE5", bg2:"#FFC9B2", broth:"#E0642E", noodle:"flake",
+    tops:[topKimchi(44, 63, 0.82), topZucchini(70, 58, 0.8), topOnion(84, 66, 0.75)] });
+  ART.tteokguk = noodleSoup("tk", { bg1:"#FFFBF2", bg2:"#F1E8D2", broth:"#F7F3E8", noodle:"ricecake",
+    tops:[topEggstrip(48, 56, 0.9), topSeaweed(74, 60, 0.82), topOnion(84, 67, 0.7)] });
+  ART.tteokguk_mandu = noodleSoup("tm", { bg1:"#FFFBF2", bg2:"#F1E8D2", broth:"#F7F3E8", noodle:"ricecake",
+    tops:[topMandu(44, 61, 0.7), topEggstrip(72, 56, 0.8), topSeaweed(78, 68, 0.72)] });
+
+  /* ── 만두 ── */
+  function dumpling(cx, cy, k, body, edge, hi){
+    return '<g transform="translate(' + cx + ' ' + cy + ') scale(' + k + ')">' +
+      '<ellipse cx="1" cy="12" rx="20" ry="4" fill="#6B4A1E" opacity=".16"/>' +
+      '<path d="M-21 4c0-12 9-20 21-20s21 8 21 20c-4 5-38 5-42 0Z" fill="' + body + '" stroke="' + edge + '" stroke-width="1.6"/>' +
+      '<path d="M-14 -6c1 4 3 7 6 9M-7 -10c1 4 2 8 4 11M0 -12c0 4 0 9 1 12M7 -10c-1 4-2 8-4 11M14 -6c-1 4-3 7-6 9" stroke="' + edge + '" stroke-width="1.8" fill="none" stroke-linecap="round"/>' +
+      '<path d="M-14 0c6-4 22-4 28 0" stroke="' + hi + '" stroke-width="2" fill="none" stroke-linecap="round" opacity=".8"/>' +
+    '</g>';
+  }
+  function manduArt(p, fried){
+    const body = fried ? "#E9A23B" : "#F6EEDC";
+    const edge = fried ? "#C97E1E" : "#E3D3B4";
+    const hi = fried ? "#F8C873" : "#FFFDF5";
+    let s = bg(p, fried ? "#FFF7E6" : "#F6FAF4", fried ? "#FFDFA6" : "#DCEFD9");
+    s += '<ellipse cx="60" cy="103" rx="44" ry="7" fill="#8A5A22" opacity=".18"/>';
+    s += '<ellipse cx="60" cy="78" rx="50" ry="26" fill="#FFFFFF"/>';
+    s += '<ellipse cx="60" cy="76" rx="44" ry="21" fill="#F6F3EC"/>';
+    s += dumpling(38, 68, 1, body, edge, hi) + dumpling(62, 60, 1.05, body, edge, hi) + dumpling(82, 72, 0.95, body, edge, hi);
+    s += '<circle cx="100" cy="95" r="10.5" fill="#FFFFFF"/><circle cx="100" cy="95" r="7.6" fill="#5B3A1E" opacity=".85"/>';
+    return svgWrap(s);
+  }
+  ART.mandu_steamed = manduArt("ms", false);
+  ART.mandu_fried = manduArt("mf", true);
+
+  /* ── 떡볶이 ── */
+  function tteokArt(p, o){
+    let s = bg(p, o.bg1, o.bg2) + steam();
+    s += '<ellipse cx="60" cy="104" rx="43" ry="6" fill="#7A2A1A" opacity=".2"/>';
+    s += '<path d="M15 60h90c-2 24-17 39-45 39S17 84 15 60Z" fill="#FFFFFF"/>';
+    s += '<path d="M21 72c4 16 16 24 39 24s35-8 39-24" fill="none" stroke="#ECE4D8" stroke-width="2" opacity=".7"/>';
+    s += '<ellipse cx="60" cy="60" rx="45" ry="13" fill="#F4EFE6"/>';
+    s += '<ellipse cx="60" cy="60" rx="40" ry="10.5" fill="' + o.sauce + '"/>';
+    s += '<ellipse cx="42" cy="56" rx="13" ry="2.8" fill="#FF9A7B" opacity=".5"/>';
+    if(o.rabokki){
+      s += '<g fill="none" stroke="#FDE68A" stroke-width="3.2" stroke-linecap="round"><path d="M28 63c5-4 9 4 14 0s9-4 14 0 9 4 14 0 9-4 14 0"/></g>';
+    }
+    [[36,58,-18],[52,53,6],[68,55,20],[84,60,-4],[44,67,10],[62,67,-12],[79,67,8]].forEach(function(c){
+      s += '<g transform="translate(' + c[0] + ' ' + c[1] + ') rotate(' + c[2] + ')"><rect x="-8.5" y="-3.8" width="17" height="7.6" rx="3.8" fill="#FFF4E2" stroke="#E3BE98" stroke-width="1"/><rect x="-5.6" y="-2.4" width="8" height="2.2" rx="1.1" fill="#FFFFFF"/></g>';
+    });
+    s += '<g transform="translate(60 61) rotate(-8)"><rect x="-8" y="-6" width="16" height="12" rx="2.4" fill="#F5D9A0" stroke="#D9B06A" stroke-width="1.2"/><path d="M-5 -2h10M-5 2h8" stroke="#D9B06A" stroke-width="1.4" stroke-linecap="round"/></g>';
+    s += topOnion(47, 61, 0.8) + topOnion(75, 62, 0.8);
+    if(o.chili) s += topChili(80, 53, 0.85);
+    return svgWrap(s);
+  }
+  ART.tteokbokki = tteokArt("tb", { bg1:"#FFF3EC", bg2:"#FFD2BE", sauce:"#E2482B" });
+  ART.tteokbokki_spicy = tteokArt("ts", { bg1:"#FFEEE6", bg2:"#FFC4AE", sauce:"#D9301F", chili:true });
+  ART.rabokki = tteokArt("rb", { bg1:"#FFF3EC", bg2:"#FFD2BE", sauce:"#E2482B", rabokki:true });
+
+  /* ── 세트 (돈김떡·쫄김만·김만떡) ── */
+  ART.combo = svgWrap(bg("cb", "#FFF8EA", "#FFE2B4") +
+    '<rect x="10" y="42" width="100" height="66" rx="13" fill="#F3E7D2" stroke="#D9C6A4" stroke-width="2"/>' +
+    '<rect x="16" y="48" width="42" height="54" rx="9" fill="#FBF6EA"/>' +
+    '<rect x="62" y="48" width="42" height="26" rx="9" fill="#FBF6EA"/>' +
+    '<rect x="62" y="78" width="42" height="24" rx="9" fill="#FBF6EA"/>' +
+    kimbapSlice(29, 68, 0.6, KB_FILLS.kimbap) +
+    kimbapSlice(45, 86, 0.55, KB_FILLS.kimbap) +
+    '<circle cx="83" cy="61" r="14" fill="#E2482B"/>' +
+    '<ellipse cx="77" cy="56" rx="5" ry="1.6" fill="#FF9A7B" opacity=".7"/>' +
+    '<g transform="translate(76 60) rotate(-16)"><rect x="-6" y="-2.8" width="12" height="5.6" rx="2.8" fill="#FFF4E2" stroke="#E3BE98" stroke-width=".8"/></g>' +
+    '<g transform="translate(88 63) rotate(12)"><rect x="-6" y="-2.8" width="12" height="5.6" rx="2.8" fill="#FFF4E2" stroke="#E3BE98" stroke-width=".8"/></g>' +
+    '<rect x="78" y="58" width="8" height="5" rx="1.4" fill="#F5D9A0" stroke="#D9B06A" stroke-width=".8" transform="rotate(20 82 60)"/>' +
+    dumpling(83, 91, 0.62, "#E9A23B", "#C97E1E", "#F8C873")
+  );
+
+  /* ── 덮밥 ── */
+  function deopbapArt(p, o){
+    let s = bg(p, o.bg1, o.bg2) + steam();
+    s += '<ellipse cx="60" cy="104" rx="43" ry="6" fill="#7A4A22" opacity=".2"/>';
+    s += '<path d="M14 62h92c-2 22-16 35-46 35S16 84 14 62Z" fill="#FFFFFF"/>';
+    s += '<path d="M20 72c3 14 15 22 40 22s37-8 40-22" fill="none" stroke="#ECE4D8" stroke-width="2" opacity=".7"/>';
+    s += '<ellipse cx="60" cy="62" rx="46" ry="13" fill="#F4EFE6"/>';
+    s += '<ellipse cx="60" cy="62" rx="41" ry="10.5" fill="#FFFDF5"/>';
+    s += '<ellipse cx="60" cy="60" rx="30" ry="8.4" fill="' + o.meat + '"/>';
+    s += '<ellipse cx="46" cy="57" rx="9" ry="3.4" fill="' + o.meatLight + '" transform="rotate(-10 46 57)"/>' +
+         '<ellipse cx="66" cy="56" rx="10" ry="3.6" fill="' + o.meatLight + '" transform="rotate(8 66 56)"/>' +
+         '<ellipse cx="76" cy="62" rx="8" ry="3" fill="' + o.meat + '" transform="rotate(-6 76 62)"/>' +
+         '<ellipse cx="54" cy="64" rx="9" ry="3.2" fill="' + o.meat + '" transform="rotate(6 54 64)"/>';
+    s += topOnion(38, 58, 0.85) + topOnion(86, 60, 0.8) + topEggstrip(58, 67, 0.7);
+    if(o.chili) s += topChili(70, 52, 0.8);
+    return svgWrap(s);
+  }
+  ART.deopbap = deopbapArt("db", { bg1:"#FFF7EA", bg2:"#FFDFB2", meat:"#8D4A26", meatLight:"#B46530" });
+  ART.deopbap_spicy = deopbapArt("dp", { bg1:"#FFEFE6", bg2:"#FFC9B5", meat:"#C53D22", meatLight:"#E45A35", chili:true });
+
+  /* ── 돈까스 덮밥 ── */
+  ART.cutlet_rice = svgWrap(bg("cr", "#FFF8EA", "#FFE3B8") +
+    '<ellipse cx="60" cy="102" rx="46" ry="8" fill="#8A5A22" opacity=".16"/>' +
+    '<ellipse cx="60" cy="76" rx="52" ry="30" fill="#FFFFFF"/>' +
+    '<ellipse cx="60" cy="74" rx="46" ry="25" fill="#F8F4EB"/>' +
+    '<path d="M18 82c0-19 10-30 26-30s26 11 26 30c-6 5-46 5-52 0Z" fill="#FFFFFF" stroke="#ECE4D6" stroke-width="1.4"/>' +
+    '<path d="M24 82c0-14 8-23 20-23s20 9 20 23" fill="none" stroke="#F3EEE3" stroke-width="2"/>' +
+    '<g transform="translate(78 71) rotate(-18)"><rect x="-7" y="-22" width="13" height="44" rx="4.5" fill="#DFA04A" stroke="#B9772A" stroke-width="1.2"/><rect x="-4" y="-19" width="2.2" height="38" rx="1.1" fill="#F3CC86"/></g>' +
+    '<g transform="translate(66 74) rotate(-14)"><rect x="-7" y="-22" width="13" height="44" rx="4.5" fill="#E4AA53" stroke="#B9772A" stroke-width="1.2"/><rect x="-4" y="-19" width="2.2" height="38" rx="1.1" fill="#F6D596"/></g>' +
+    '<path d="M58 64c7 3 14-3 22 0s11 1 14-3" stroke="#6B3410" stroke-width="3.4" fill="none" stroke-linecap="round" opacity=".9"/>' +
+    topOnion(36, 76, 0.9) + topEggstrip(32, 86, 0.75)
+  );
+
+  /* ── 볶음밥 ── */
+  function friedRiceArt(p, o){
+    let s = bg(p, o.bg1, o.bg2);
+    s += '<ellipse cx="60" cy="102" rx="46" ry="8" fill="#8A5A22" opacity=".16"/>';
+    s += '<ellipse cx="60" cy="76" rx="52" ry="30" fill="#FFFFFF"/>';
+    s += '<ellipse cx="60" cy="74" rx="46" ry="25" fill="#F8F4EB"/>';
+    s += '<path d="M20 78c2-22 18-36 40-36s38 14 40 36c-10 8-70 8-80 0Z" fill="' + o.rice + '"/>';
+    [[30,70],[40,60],[54,54],[72,56],[86,66],[34,79],[52,78],[70,78],[90,79],[64,66]].forEach(function(pt, i){
+      s += '<circle cx="' + pt[0] + '" cy="' + pt[1] + '" r="2.6" fill="' + o.bits[i % o.bits.length] + '"/>';
+    });
+    if(o.kimchi){
+      s += '<rect x="40" y="60" width="12" height="6.4" rx="2.2" fill="#C83A22" transform="rotate(-18 46 63)"/>' +
+           '<rect x="68" y="64" width="12" height="6.4" rx="2.2" fill="#D9502C" transform="rotate(14 74 67)"/>';
+    }
+    if(o.octopus){
+      s += '<g transform="translate(76 58) rotate(12)"><path d="M-8 4c0-8 5-12 11-11 5 1 8 5 7 10-3-3-6-3-8 0 3 2 5 4 5 7-4-1-7-3-9-6-1 3-3 5-6 6 1-3 1-5 0-6Z" fill="#B93A4A"/><circle cx="-1" cy="-2" r="1.4" fill="#7A1F2E"/></g>';
+    }
+    s += '<ellipse cx="58" cy="50" rx="18" ry="11" fill="#FFFFFF"/><ellipse cx="58" cy="50" rx="18" ry="11" fill="none" stroke="#EFE7D8" stroke-width="1"/>' +
+         '<circle cx="59" cy="49" r="6.2" fill="#F6B81E"/><circle cx="57" cy="47" r="2" fill="#FFE08A" opacity=".8"/>';
+    return svgWrap(s);
+  }
+  ART.fried_rice = friedRiceArt("fr", { bg1:"#FFF8E8", bg2:"#FFE0AE", rice:"#E3B150", bits:["#F97316","#4CAF50","#FFE07A","#D97706"] });
+  ART.fried_rice_kimchi = friedRiceArt("fk", { bg1:"#FFF1E8", bg2:"#FFD0BC", rice:"#D9703E", bits:["#B83A1B","#4CAF50","#FFE07A","#F6845B"], kimchi:true });
+  ART.fried_rice_spicy = friedRiceArt("fs", { bg1:"#FFEEE6", bg2:"#FFC6B2", rice:"#C9472C", bits:["#7A1F2E","#4CAF50","#FFE07A","#E86A4A"], octopus:true });
+
+  /* ── 오므라이스 ── */
+  ART.omurice = svgWrap(bg("om", "#FFF7E8", "#FFE1AE") +
+    '<ellipse cx="60" cy="102" rx="46" ry="8" fill="#8A5A22" opacity=".16"/>' +
+    '<ellipse cx="60" cy="76" rx="52" ry="30" fill="#FFFFFF"/>' +
+    '<ellipse cx="60" cy="74" rx="46" ry="25" fill="#F8F4EB"/>' +
+    '<ellipse cx="60" cy="70" rx="36" ry="21" fill="#F2B93B"/>' +
+    '<ellipse cx="60" cy="67" rx="34" ry="19" fill="#FFD75E"/>' +
+    '<path d="M32 62c8-10 46-14 56-2" stroke="#FFE896" stroke-width="4" fill="none" stroke-linecap="round" opacity=".85"/>' +
+    '<path d="M38 68c4 6 8-6 12 0s8-6 12 0 8-6 12 0 8-6 12 0" stroke="#DC2626" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>' +
+    '<ellipse cx="30" cy="88" rx="7" ry="4" fill="#5CBF6A"/><ellipse cx="92" cy="88" rx="6" ry="3.4" fill="#E03131"/>'
+  );
+
+  /* ── 찌개·탕 (뚝배기) ── */
+  function jjigaeArt(p, o){
+    let s = bg(p, o.bg1, o.bg2) + steam();
+    s += '<ellipse cx="60" cy="104" rx="40" ry="6" fill="#3A1F14" opacity=".22"/>';
+    s += '<rect x="8" y="63" width="12" height="8" rx="4" fill="#2C1E18"/><rect x="100" y="63" width="12" height="8" rx="4" fill="#2C1E18"/>';
+    s += '<path d="M14 62h92c-2 22-16 36-46 36S16 84 14 62Z" fill="#3B2A22"/>';
+    s += '<path d="M20 70c3 14 14 22 40 22s37-8 40-22" fill="none" stroke="#5A4438" stroke-width="2.4" opacity=".8"/>';
+    s += '<ellipse cx="60" cy="62" rx="46" ry="13" fill="#4A362D"/>';
+    s += '<ellipse cx="60" cy="62" rx="41" ry="10.5" fill="' + o.soup + '"/>';
+    s += '<ellipse cx="46" cy="58" rx="12" ry="2.4" fill="#FFFFFF" opacity=".22"/>';
+    (o.tops || []).forEach(function(t){ s += t; });
+    return svgWrap(s);
+  }
+  ART.jjigae_doenjang = jjigaeArt("jd", { bg1:"#FFF7EA", bg2:"#FFDDB4", soup:"#B47A3C",
+    tops:[topTofu(42, 60, 0.85), topTofu(74, 60, 0.85), topZucchini(58, 67, 0.78), topOnion(85, 66, 0.7), topChili(58, 55, 0.58)] });
+  ART.jjigae_sundubu = jjigaeArt("js", { bg1:"#FFEFE6", bg2:"#FFC8B2", soup:"#E2552B",
+    tops:[topTofu(42, 60, 0.85), topYolk(68, 58, 0.85), topOnion(84, 65, 0.7), topChili(52, 56, 0.68)] });
+  ART.jjigae_kimchi = jjigaeArt("jk", { bg1:"#FFEEE6", bg2:"#FFC4AE", soup:"#D6472B",
+    tops:[topKimchi(44, 62, 0.85), topMeat(70, 58, 0.8), topTofu(82, 64, 0.75), topOnion(58, 56, 0.65)] });
+  ART.yukgaejang = jjigaeArt("yk", { bg1:"#FFEEE6", bg2:"#FFC1AA", soup:"#B53A22",
+    tops:[topMeat(42, 60, 0.85), topMeat(72, 62, 0.8), topOnion(58, 57, 0.7), topChili(84, 58, 0.7), topEggstrip(60, 67, 0.7)] });
+  ART.kongnamul = jjigaeArt("kn", { bg1:"#FBF8EC", bg2:"#EDE1BE", soup:"#EAD9A6",
+    tops:[topSprout(40, 60, 0.85), topSprout(70, 62, 0.85), topOnion(86, 57, 0.65), topChili(56, 67, 0.58)] });
+
+  /* ── 찌개 + 비빔밥 ── */
+  function miniPot(cx, cy, k, soup){
+    return '<g transform="translate(' + cx + ' ' + cy + ') scale(' + k + ')">' +
+      '<ellipse cx="0" cy="34" rx="36" ry="5" fill="#3A1F14" opacity=".2"/>' +
+      '<path d="M-34 0h68c-1.5 16-12 27-34 27S-32.5 16-34 0Z" fill="#3B2A22"/>' +
+      '<ellipse cx="0" cy="0" rx="34" ry="10" fill="#4A362D"/>' +
+      '<ellipse cx="0" cy="0" rx="30" ry="7.6" fill="' + soup + '"/>' +
+      '<ellipse cx="-10" cy="-2.5" rx="9" ry="1.8" fill="#FFFFFF" opacity=".22"/>' +
+    '</g>';
+  }
+  function bibimbapBowl(cx, cy, k){
+    return '<g transform="translate(' + cx + ' ' + cy + ') scale(' + k + ')">' +
+      '<ellipse cx="0" cy="30" rx="30" ry="5" fill="#6B3A1E" opacity=".18"/>' +
+      '<path d="M-28 0h56c-1.5 15-11 24-28 24S-26.5 15-28 0Z" fill="#FFFFFF"/>' +
+      '<ellipse cx="0" cy="0" rx="28" ry="8.6" fill="#F4EFE6"/>' +
+      '<ellipse cx="0" cy="0" rx="24" ry="6.6" fill="#FFFDF5"/>' +
+      '<ellipse cx="-12" cy="-1.5" rx="6.6" ry="3" fill="#F97316" transform="rotate(-10 -12 -1.5)"/>' +
+      '<ellipse cx="11" cy="-1.5" rx="6.6" ry="3" fill="#22C55E" transform="rotate(10 11 -1.5)"/>' +
+      '<ellipse cx="-6" cy="3" rx="6.4" ry="2.8" fill="#A16207"/>' +
+      '<ellipse cx="7" cy="3.2" rx="6.2" ry="2.8" fill="#EAB308"/>' +
+      '<ellipse cx="0" cy="0.4" rx="5" ry="3" fill="#DC2626"/>' +
+      '<circle cx="0" cy="-1" r="2.8" fill="#FBBF24"/>' +
+    '</g>';
+  }
+  ART.stew_bibimbap = svgWrap(bg("sb", "#FFF6EA", "#FFDDB9") + steam() +
+    miniPot(34, 62, 0.72, "#C8552B") + bibimbapBowl(84, 66, 0.82) +
+    topOnion(18, 62, 0.6) + topTofu(40, 61, 0.6)
+  );
+
+  /* ── 돈까스 ── */
+  function cutletArt(p, o){
+    let s = bg(p, o.bg1 || "#FFF8E8", o.bg2 || "#FFE2B2");
+    s += '<ellipse cx="60" cy="102" rx="46" ry="8" fill="#8A5A22" opacity=".16"/>';
+    s += '<ellipse cx="60" cy="76" rx="52" ry="30" fill="#FFFFFF"/>';
+    s += '<ellipse cx="60" cy="74" rx="46" ry="25" fill="#F8F4EB"/>';
+    // 양배추 샐러드
+    s += '<path d="M12 68c6-10 16-14 24-12-2 8-8 15-16 17-4 0-7-1-8-5Z" fill="#E9F5DC"/>' +
+         '<path d="M17 73c8-8 18-10 25-7-4 6-11 10-18 11-4 0-6-1-7-4Z" fill="#F6FBEE"/>' +
+         '<path d="M14 62c6-6 12-8 18-7M21 71c5-4 10-5 15-4M17 66c4-4 8-5 12-5" stroke="#7CCB6A" stroke-width="2" fill="none" stroke-linecap="round"/>';
+    // 등심 슬라이스 5장
+    for(let i = -2; i <= 2; i++){
+      const x = 72 + i * 10.4, y = 71 + i * 1.5;
+      s += '<g transform="translate(' + x + ' ' + y + ') rotate(-24)">' +
+        '<rect x="-5.4" y="-19" width="10.8" height="38" rx="4.2" fill="#DFA04A" stroke="#B9772A" stroke-width="1.2"/>' +
+        '<rect x="-3.6" y="-17" width="2" height="34" rx="1" fill="#F3CC86" opacity=".85"/>';
+      if(o.fill) s += '<rect x="-1.2" y="-15" width="3.6" height="30" rx="1.8" fill="' + o.fill + '"/>';
+      s += '<circle cx="1.8" cy="-9" r="1" fill="#C98A36"/><circle cx="-1" cy="5" r="1" fill="#C98A36"/><circle cx="2" cy="12" r="1" fill="#C98A36"/></g>';
+    }
+    s += '<path d="M56 52c7 4 12-3 19 0s10 2 15-2" stroke="' + (o.sauce || "#7A3E12") + '" stroke-width="4" fill="none" stroke-linecap="round" opacity=".9"/>';
+    if(o.chili) s += topChili(90, 46, 0.85);
+    return svgWrap(s);
+  }
+  ART.cutlet = cutletArt("ct", {});
+  ART.cutlet_spicy = cutletArt("cs", { bg1:"#FFEFE6", bg2:"#FFC9B5", sauce:"#D9301F", chili:true });
+  ART.cutlet_cheese = cutletArt("cc", { bg1:"#FFF9E6", bg2:"#FFE9A8", fill:"#FDE047" });
+  ART.cutlet_sweetpotato = cutletArt("cp", { bg1:"#FFF7E8", bg2:"#FFDCA8", fill:"#F59E0B" });
+
+  /* ── 함박스테이크 ── */
+  ART.hambak = svgWrap(bg("hb", "#FFF7EA", "#FFDEAD") + steam() +
+    '<ellipse cx="60" cy="102" rx="46" ry="8" fill="#8A5A22" opacity=".16"/>' +
+    '<ellipse cx="60" cy="76" rx="52" ry="30" fill="#FFFFFF"/>' +
+    '<ellipse cx="60" cy="74" rx="46" ry="25" fill="#F8F4EB"/>' +
+    '<circle cx="25" cy="76" r="9" fill="#3FA34D"/><circle cx="22" cy="70" r="6" fill="#5CBF6A"/><circle cx="30" cy="71" r="5.5" fill="#4FB35D"/><rect x="23" y="82" width="4" height="8" rx="2" fill="#9BD18C"/>' +
+    '<g fill="#F6C445"><circle cx="95" cy="78" r="2.6"/><circle cx="100" cy="73" r="2.6"/><circle cx="90" cy="74" r="2.4"/><circle cx="95" cy="70" r="2.4"/></g>' +
+    '<ellipse cx="60" cy="80" rx="30" ry="14" fill="#7A4024"/>' +
+    '<ellipse cx="60" cy="72" rx="31" ry="16" fill="#9A5631"/>' +
+    '<ellipse cx="60" cy="68" rx="29" ry="14" fill="#AE663B"/>' +
+    '<path d="M36 68c8-7 40-9 50-1-2 7-12 11-26 11s-22-4-24-10Z" fill="#5E3316" opacity=".88"/>' +
+    '<ellipse cx="49" cy="64" rx="8" ry="2.4" fill="#8A5A2A" opacity=".8"/>' +
+    '<path d="M48 88c8 2 16 2 24 0" stroke="#E9D7BF" stroke-width="2" fill="none" stroke-linecap="round" opacity=".6"/>'
+  );
+
+  /* ── 1인 정식 (밥 포함) ── */
+  function setArt(p, o){
+    let s = bg(p, "#FFF9EC", "#FFE6BE") + steam();
+    s += '<rect x="8" y="42" width="104" height="68" rx="13" fill="#F3E7D2" stroke="#D9C6A4" stroke-width="2"/>';
+    s += '<rect x="14" y="48" width="56" height="56" rx="9" fill="#FBF6EA"/>';
+    s += '<rect x="74" y="48" width="32" height="56" rx="9" fill="#FBF6EA"/>';
+    s += '<g transform="translate(42 58)">' +
+      '<ellipse cx="0" cy="36" rx="24" ry="4.4" fill="#7A4A22" opacity=".16"/>' +
+      '<path d="M-24 0h48c-1 15-9 24-24 24S-23 15-24 0Z" fill="#FFFFFF"/>' +
+      '<ellipse cx="0" cy="0" rx="24" ry="7.4" fill="#F4EFE6"/>' +
+      '<ellipse cx="0" cy="0" rx="20.5" ry="5.6" fill="' + o.broth + '"/>' +
+      o.food +
+    '</g>';
+    for(let i = 0; i < 3; i++){
+      s += '<g transform="translate(' + (80 + i * 7.4) + ' ' + (66 + i * 1.6) + ') rotate(-22)"><rect x="-3.6" y="-14" width="7.2" height="28" rx="3" fill="#DFA04A" stroke="#B9772A" stroke-width="1"/><rect x="-2.2" y="-12" width="1.6" height="24" rx=".8" fill="#F3CC86"/></g>';
+    }
+    s += '<rect x="78" y="88" width="11" height="7" rx="2" fill="#FDE047" stroke="#E3C21E" stroke-width="1"/><rect x="88" y="90" width="10" height="6" rx="2" fill="#FFE86A" stroke="#E3C21E" stroke-width="1"/>';
+    s += '<circle cx="30" cy="97" r="6" fill="#FFFFFF"/><circle cx="30" cy="97" r="4" fill="#6B3410"/>';
+    return svgWrap(s);
+  }
+  ART.set_jjol = setArt("s1", { broth:"#E23D28",
+    food:'<g fill="none" stroke="#FFF4D6" stroke-width="3.4" stroke-linecap="round"><path d="M-15 -1c4-3 7 3 11 0s7-3 11 0"/><path d="M-15 3c4-3 7 3 11 0s7-3 11 0"/></g><ellipse cx="-7" cy="-2.5" rx="5" ry="2.2" fill="#4CAF50"/><ellipse cx="7" cy="0" rx="5" ry="2.2" fill="#F6C445"/>' });
+  ART.set_ramen = setArt("s2", { broth:"#F26B1D",
+    food:'<g fill="none" stroke="#FDE68A" stroke-width="3" stroke-linecap="round"><path d="M-15 -1c4-3 7 3 11 0s7-3 11 0"/><path d="M-15 3c4-3 7 3 11 0s7-3 11 0"/></g><circle cx="-7" cy="-2" r="4" fill="#FFFFFF"/><circle cx="-7" cy="-2" r="2" fill="#F6B81E"/><circle cx="7" cy="1" r="1.8" fill="#7CCB6A"/>' });
+  ART.set_tteok = setArt("s3", { broth:"#E2482B",
+    food:'<g><rect x="-15" y="-4" width="11" height="5" rx="2.5" fill="#FFF4E2" stroke="#E3BE98" stroke-width=".8" transform="rotate(-10 -9 -1)"/><rect x="1" y="-3" width="11" height="5" rx="2.5" fill="#FFF4E2" stroke="#E3BE98" stroke-width=".8" transform="rotate(8 6 0)"/><rect x="-7" y="2" width="11" height="5" rx="2.5" fill="#FFF4E2" stroke="#E3BE98" stroke-width=".8" transform="rotate(-4 -1 4)"/></g><circle cx="10" cy="-2" r="1.8" fill="#7CCB6A"/>' });
+  ART.set_udon = setArt("s4", { broth:"#EFDFAF",
+    food:'<g fill="none" stroke="#FFFDF2" stroke-width="4" stroke-linecap="round"><path d="M-15 -1c4-3 7 3 11 0s7-3 11 0"/></g><circle cx="-6" cy="-1" r="4.4" fill="#FFFFFF"/><path d="M-7.6 -2a2.4 2.4 0 1 1 3.2 3" stroke="#F47C9B" stroke-width="1.4" fill="none" stroke-linecap="round"/><circle cx="8" cy="1" r="1.8" fill="#7CCB6A"/>' });
+
+  /* ── 마실거리 ── */
+  function canArt(x, y, k, c1, c2, emblem){
+    return '<g transform="translate(' + x + ' ' + y + ') scale(' + k + ')">' +
+      '<ellipse cx="0" cy="36" rx="15" ry="3.2" fill="#5A6B7A" opacity=".16"/>' +
+      '<rect x="-13" y="-30" width="26" height="64" rx="7" fill="' + c1 + '"/>' +
+      '<rect x="-13" y="-8" width="26" height="14" fill="' + c2 + '"/>' +
+      '<rect x="-13" y="-30" width="26" height="64" rx="7" fill="none" stroke="#000000" stroke-opacity=".08" stroke-width="1"/>' +
+      '<ellipse cx="0" cy="-30" rx="11" ry="3.4" fill="#D7DEE4"/><ellipse cx="0" cy="-30" rx="6" ry="1.8" fill="#AEBAC4"/>' +
+      '<rect x="-9.5" y="-24" width="3.4" height="52" rx="1.7" fill="#FFFFFF" opacity=".28"/>' +
+      emblem +
+    '</g>';
+  }
+  ART.drink_can = svgWrap(bg("dc", "#EEF7FF", "#CFE3F5") +
+    canArt(37, 67, 0.88, "#E53935", "#B71C1C",
+      '<path d="M-13 1c8-5 18-5 26 0v7c-8-5-18-5-26 0Z" fill="#FFFFFF" opacity=".9"/>') +
+    canArt(81, 70, 0.8, "#2E9E4F", "#1B7A3A",
+      '<circle cx="-4" cy="1" r="3.2" fill="#FFFFFF" opacity=".95"/><circle cx="3" cy="-1" r="2.4" fill="#FFFFFF" opacity=".95"/><circle cx="4" cy="4" r="2" fill="#FFFFFF" opacity=".9"/>') +
+    '<g fill="#FFFFFF" opacity=".8"><circle cx="20" cy="38" r="2"/><circle cx="104" cy="46" r="2.2"/><circle cx="102" cy="92" r="1.8"/></g>'
+  );
+  ART.drink_grape = svgWrap(bg("dg", "#F4EEFF", "#DCC9F5") +
+    canArt(60, 64, 1.14, "#7E3FA8", "#4C1D95",
+      '<g fill="#C4B5FD"><circle cx="-5" cy="-2" r="3"/><circle cx="3" cy="-2" r="3"/><circle cx="0" cy="4" r="3"/></g><path d="M0 -7c1-3 3-4 6-4" stroke="#86EFAC" stroke-width="2" fill="none" stroke-linecap="round"/>') +
+    '<g fill="#FFFFFF" opacity=".75"><circle cx="22" cy="34" r="2.2"/><circle cx="100" cy="40" r="2"/><circle cx="98" cy="88" r="1.8"/></g>'
+  );
+  function bottleArt(x, y, k, c1, c2, label, bubbles){
+    return '<g transform="translate(' + x + ' ' + y + ') scale(' + k + ')">' +
+      '<ellipse cx="0" cy="42" rx="17" ry="3.6" fill="#5A6B7A" opacity=".16"/>' +
+      '<rect x="-7" y="-46" width="14" height="10" rx="3" fill="' + c2 + '"/>' +
+      '<rect x="-6.5" y="-37" width="13" height="6" rx="1.5" fill="' + c1 + '"/>' +
+      '<path d="M-8 -32h16c0 7 9 11 9 22v42c0 5-3.5 8-8.5 8h-17c-5 0-8.5-3-8.5-8v-42c0-11 9-15 9-22Z" fill="' + c1 + '"/>' +
+      '<rect x="-17" y="-2" width="34" height="20" fill="#FFFFFF"/>' +
+      '<rect x="-17" y="-2" width="34" height="4" fill="' + c2 + '"/>' +
+      '<rect x="-17" y="14" width="34" height="4" fill="' + c2 + '"/>' +
+      label +
+      '<rect x="-14" y="-26" width="4" height="60" rx="2" fill="#FFFFFF" opacity=".3"/>' +
+      (bubbles || '') +
+    '</g>';
+  }
+  const colaLabel = '<circle cx="0" cy="8" r="7" fill="#E53935"/><path d="M-5 8c3-3 7-3 10 0" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round"/>';
+  ART.drink_bottle = svgWrap(bg("db2", "#EEF7FF", "#CFE3F5") +
+    bottleArt(60, 66, 0.86, "#C62828", "#7F1010", colaLabel,
+      '<g fill="#FFFFFF" opacity=".75"><circle cx="26" cy="40" r="2.2"/><circle cx="96" cy="52" r="2"/><circle cx="24" cy="86" r="1.8"/></g>')
+  );
+  ART.drink_large = svgWrap(bg("dl", "#EEF7FF", "#C9DEF5") +
+    bottleArt(60, 66, 1.0, "#C62828", "#7F1010", colaLabel,
+      '<g fill="#FFFFFF" opacity=".75"><circle cx="20" cy="30" r="2.4"/><circle cx="102" cy="44" r="2.2"/><circle cx="22" cy="84" r="2"/><circle cx="100" cy="92" r="2"/></g>')
+  );
+
+  /* ── 로고: 실제 파파쿡스 브랜드 이미지(data URI) 3종 사용 — 상단 엠블럼 · 히어로 캐릭터 · 푸터 워드마크 ── */
+})();
+
+/* ══════════════════════════════════════════════════════════════════
+   🧩 앱 로직
+   ══════════════════════════════════════════════════════════════════ */
+(function(){
+  "use strict";
+  const $ = (id) => document.getElementById(id);
+  const won = (n) => Math.round(n).toLocaleString("ko-KR") + "원";
+  const esc = (s) => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+  const state = {
+    orderType: "delivery",           // "delivery" | "pickup"
+    cart: [],                        // [{key,itemId,name,art,unitPrice,qty,options:[...]}]
+    option: null,                    // {item, qty, sel:{groupId:[choiceId]}, groups:[...]}
+  };
+
+  /* ── 가게 정보 바인딩 ── */
+  function telHref(){ return "tel:" + STORE.phone.replace(/[^+\d]/g, ""); }
+  function groupsFor(item){
+    const catOpts = CATEGORY_OPTIONS[item.cat] || [];
+    const ids = [];
+    catOpts.concat(item.options || []).forEach(id => { if(ids.indexOf(id) === -1) ids.push(id); });
+    return ids.map(id => OPTION_GROUPS[id]).filter(Boolean);
+  }
+  function priceText(m){
+    const range = groupsFor(m).some(g => g.required && g.choices.some(c => c.price > 0));
+    return won(m.price) + (range ? "~" : "");
+  }
+
+  function applyStore(){
+    document.title = STORE.name + " · QR 주문 메뉴판";
+    $("topName").textContent = STORE.name;
+    $("storeKicker").textContent = STORE.kicker;
+    $("storeTitle").textContent = STORE.name;
+    $("storeMeta").textContent = "메뉴·가격 기준일 " + STORE.updatedAt + " · 메뉴 " + MENU.length + "개";
+    $("heroHours").textContent = STORE.hours;
+    $("heroClosed").textContent = STORE.closed;
+    $("heroDelivery").textContent = STORE.deliveryHours + " · 최소주문 " + won(STORE.minOrder);
+    const th = telHref();
+    ["topTel", "storeTel", "telBtn", "fabTel"].forEach(id => { if($(id)) $(id).href = th; });
+    $("topTel").setAttribute("aria-label", "전화 주문 " + STORE.phone);
+    $("fabTel").setAttribute("aria-label", "전화 주문 " + STORE.phone);
+    $("storeTel").setAttribute("aria-label", "전화 주문 " + STORE.phone);
+    $("storeTel").querySelector("span").textContent = STORE.phone + " 전화 주문";
+    $("telBtn").setAttribute("aria-label", "전화 주문 " + STORE.phone);
+    $("telBtnText").textContent = STORE.phone + " 전화로 주문하기";
+    const ns = document.querySelector("noscript div");
+    if(ns) ns.textContent = "이 메뉴판은 자바스크립트가 필요해요. 가게로 전화(" + STORE.phone + ") 주문해 주세요.";
+  }
+
+  /* ── 무료배달 배너 ── */
+  function renderBanner(){
+    const wrap = $("eventWrap");
+    wrap.innerHTML =
+      '<div class="event" role="note" aria-label="무료배달 안내">' +
+        '<div class="event-emoji" aria-hidden="true">🛵</div>' +
+        '<div class="event-body">' +
+          '<span class="event-badge">무료배달</span>' +
+          '<p class="event-title">주문금액 ' + won(STORE.freeDelivery) + ' 이상 무료배달 서비스</p>' +
+          '<p class="event-desc">배달 최소주문금액 ' + won(STORE.minOrder) + ' · ' + esc(STORE.closed) + '</p>' +
+        '</div>' +
+      '</div>';
+  }
+
+  const LOGO_WORDMARK = "data:image/webp;base64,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";
+  function renderFooter(){
+    $("footer").innerHTML =
+      '<div class="foot-brand">' +
+        '<img class="foot-wordmark" src="' + LOGO_WORDMARK + '" alt="' + esc(STORE.name) + ' 로고" width="220" height="51">' +
+        '<div class="foot-addr">' + esc(STORE.address) + '</div>' +
+      '</div>' +
+      '<ul class="foot-info">' +
+        '<li><span class="k">영업시간</span><span>' + esc(STORE.hours) + '<br>' + esc(STORE.deliveryHours) + '</span></li>' +
+        '<li><span class="k">정기 휴무</span><span>' + esc(STORE.closed) + '</span></li>' +
+        '<li><span class="k">배달 주문</span><span>최소주문 ' + won(STORE.minOrder) + ' · ' + won(STORE.freeDelivery) + ' 이상 무료배달<br>배달비는 가게에 확인해 주세요</span></li>' +
+        '<li><span class="k">가게 전화</span><span><a href="' + telHref() + '">' + esc(STORE.phone) + '</a></span></li>' +
+        '<li><span class="k">원산지</span><span>' + esc(STORE.origin) + '</span></li>' +
+      '</ul>' +
+      '<div class="foot-notice">' +
+        '<b>📄 안내</b>' +
+        '<ul>' +
+          '<li>· 메뉴·가격·옵션은 파파쿡스 김밥 QR 메뉴판(' + esc(STORE.updatedAt) + ' 기준)에서 그대로 옮겼어요.</li>' +
+          '<li>· 배달 최소주문금액은 ' + won(STORE.minOrder) + ', 주문금액 ' + won(STORE.freeDelivery) + ' 이상은 무료배달이에요.</li>' +
+          '<li>· ' + esc(STORE.closed) + '이에요.</li>' +
+          '<li>· 주문은 전화로 접수돼요. 온라인 결제는 없고, 만나서 카드 또는 현금으로 결제해요.</li>' +
+          '<li>· 메뉴·가격은 가게 사정에 따라 달라질 수 있어요.</li>' +
+        '</ul>' +
+      '</div>' +
+      '<div class="foot-copy">' + esc(STORE.name) + ' · ' + esc(STORE.address) + ' · ' + esc(STORE.phone) + '</div>';
+  }
+
+  /* ── 메뉴 렌더링 ── */
+  function renderMenu(){
+    $("tabs").innerHTML = CATEGORIES.map((c, i) =>
+      '<button type="button" class="tab' + (i === 0 ? ' on' : '') + '" data-cat="' + esc(c.id) + '" data-idx="' + i + '" role="tab" aria-selected="' + (i === 0) + '">' + esc(c.name) + '</button>'
+    ).join("");
+
+    $("menuRoot").innerHTML = CATEGORIES.map((c, i) => {
+      const items = MENU.filter(m => m.cat === c.id);
+      if(!items.length) return "";
+      return '<section class="menu-sec" id="sec-' + i + '" data-cat="' + esc(c.id) + '" aria-label="' + esc(c.name) + '">' +
+        '<div class="sec-head"><h2>' + esc(c.name) + (c.badge ? '<span class="catbadge' + (c.badge === "베스트" ? " best" : "") + '">' + esc(c.badge) + '</span>' : '') + '</h2><span>' + items.length + '개</span></div>' +
+        (c.note ? '<p class="sec-note">' + esc(c.note) + '</p>' : '') +
+        items.map(menuRowHtml).join("") +
+      '</section>';
+    }).join("") +
+    '<p class="menu-end">메뉴·가격은 파파쿡스 김밥 QR 메뉴판(' + esc(STORE.updatedAt) + ' 기준)을 그대로 옮겼어요.<br>가게 사정에 따라 조기 품절되거나 가격이 바뀔 수 있어요.</p>';
+  }
+
+  function menuRowHtml(m){
+    const sold = !!m.soldOut;
+    return '<button type="button" class="menu-item' + (sold ? " tbd" : "") + '" data-item="' + esc(m.id) + '" aria-label="' + esc(m.name) + ' ' + esc(priceText(m)) + (sold ? ' 품절' : ' 옵션 선택') + '">' +
+      '<div class="mi-body">' +
+        (sold ? '<div class="mi-badges"><span class="badge age">품절</span></div>' : '') +
+        '<div class="mi-name">' + esc(m.name) + '</div>' +
+        (m.note ? '<p class="mi-desc">' + esc(m.note) + '</p>' : '') +
+        '<div class="mi-prices"><div class="mi-pl-single">' + esc(priceText(m)) + '</div></div>' +
+      '</div>' +
+      '<div class="mi-thumb">' + (ART[m.art] || ART.kimbap) +
+        (sold ? '<span class="mi-tbd-chip">품절</span>' : '<span class="mi-plus" aria-hidden="true">+</span>') +
+      '</div>' +
+    '</button>';
+  }
+
+  /* ── 주문 방식 ── */
+  function setOrderType(type){
+    state.orderType = type;
+    const isD = type === "delivery";
+    $("segDelivery").classList.toggle("on", isD);
+    $("segPickup").classList.toggle("on", !isD);
+    $("segDelivery").setAttribute("aria-selected", String(isD));
+    $("segPickup").setAttribute("aria-selected", String(!isD));
+    $("cartSegDelivery").classList.toggle("on", isD);
+    $("cartSegPickup").classList.toggle("on", !isD);
+    $("cartSegDelivery").setAttribute("aria-selected", String(isD));
+    $("cartSegPickup").setAttribute("aria-selected", String(!isD));
+    $("modeTag").textContent = isD ? "배달" : "포장";
+    $("modeTag").classList.toggle("pickup", !isD);
+    $("areaNote").innerHTML = isD
+      ? '🛵 <span><b>배달 주문</b> · 최소주문금액 <b>' + won(STORE.minOrder) + '</b> · <b>' + won(STORE.freeDelivery) + ' 이상 무료배달</b> · 배달비는 가게 확인</span>'
+      : '🥡 <span><b>포장 주문</b> · 매장에서 바로 받아 가세요 · ' + esc(STORE.address) + '</span>';
+    $("minOrderNote").innerHTML = isD
+      ? '배달 최소주문금액<b>' + won(STORE.minOrder) + '</b>'
+      : '포장 주문<b>매장에서 바로 픽업</b>';
+    updateCallGuide();
+    updateFreeMeter();
+    if($("cartSheet").classList.contains("open")) renderCartSheet();
+  }
+
+  function updateCallGuide(){
+    const isD = state.orderType === "delivery";
+    $("callGuideBody").innerHTML = isD
+      ? '통화 연결되면 <b>받으실 주소</b>와 <b>결제 방식(만나서 현금 / 만나서 카드)</b>을 말씀해 주시면 바로 접수해 드립니다.'
+      : '통화 연결되면 <b>방문하실 시간</b>과 <b>결제 방식(만나서 현금 / 만나서 카드)</b>을 말씀해 주시면 바로 접수해 드립니다.';
+    $("orderNote").innerHTML = isD
+      ? '🛵 배달 최소주문금액 <b>' + won(STORE.minOrder) + '</b> · <b>' + won(STORE.freeDelivery) + ' 이상 무료배달</b><br>배달비는 가게에 확인해 주세요.'
+      : '🥡 매장에서 바로 받아 가세요 · ' + esc(STORE.address);
+  }
+
+  /* ── 옵션 시트 ── */
+  function openOption(itemId){
+    const item = MENU.find(m => m.id === itemId);
+    if(!item) return;
+    if(item.soldOut){ showToast("품절된 메뉴예요"); return; }
+    const groups = groupsFor(item);
+    const sel = {};
+    groups.forEach(g => { if(g.required && g.max === 1 && g.choices.length) sel[g.id] = [g.choices[0].id]; });
+    state.option = { item, qty: 1, sel, groups };
+    $("optName").textContent = item.name;
+    $("optDesc").textContent = item.note || "";
+    $("optDesc").style.display = item.note ? "" : "none";
+    renderOptionGroups();
+    $("optScroll").scrollTop = 0;
+    openSheet($("optionSheet"));
+  }
+
+  function renderOptionGroups(){
+    const st = state.option;
+    if(!st) return;
+    const { groups, sel } = st;
+    $("optQty").textContent = st.qty;
+    $("optMinus").disabled = st.qty <= 1;
+    const host = $("optGroups");
+    if(!groups.length){
+      host.innerHTML = '<div class="opt-empty">고를 옵션이 없는 메뉴예요. 수량만 정해 주세요</div>';
+      updateOptionCta();
+      return;
+    }
+    host.innerHTML = groups.map(g => {
+      const picked = sel[g.id] || [];
+      const single = g.max === 1;
+      const rule = single ? (g.required ? "하나 고르기" : "고르면 추가") : "최대 " + g.max + "개";
+      const full = picked.length >= g.max;
+      const head = '<div class="grp-head"><div class="grp-title">' + esc(g.name) + '</div>' +
+        (g.required ? '<span class="req">필수</span>' : '<span class="optb">선택</span>') + '</div>' +
+        '<div class="grp-sub">' + esc(rule) + '</div>';
+      const rows = g.choices.map(c => {
+        const on = picked.indexOf(c.id) !== -1;
+        const off = !single && full && !on;
+        const radioCls = (g.required && single) ? '' : ' check';
+        const priceTxt = c.price > 0 ? "+" + c.price.toLocaleString("ko-KR") + "원" : "";
+        return '<button type="button" class="opt-row' + (on ? ' sel' : '') + radioCls + (off ? ' off' : '') + '" data-group="' + esc(g.id) + '" data-choice="' + esc(c.id) + '" aria-pressed="' + on + '"' + (off ? ' disabled' : '') + '>' +
+          '<span class="radio" aria-hidden="true"></span>' +
+          '<span class="opt-label"><span>' + esc(c.name) + '</span></span>' +
+          '<span class="opt-price">' + priceTxt + '</span>' +
+        '</button>';
+      }).join("");
+      return '<div class="opt-group" data-group="' + esc(g.id) + '">' + head + '<div class="opt-list">' + rows + '</div></div>';
+    }).join("");
+    updateOptionCta();
+  }
+
+  function optionUnitPrice(){
+    const st = state.option;
+    if(!st) return 0;
+    let sum = st.item.price;
+    st.groups.forEach(g => {
+      (st.sel[g.id] || []).forEach(cid => {
+        const c = g.choices.find(x => x.id === cid);
+        if(c) sum += c.price;
+      });
+    });
+    return sum;
+  }
+  function optionReady(){
+    const st = state.option;
+    if(!st) return false;
+    return st.groups.every(g => {
+      const n = (st.sel[g.id] || []).length;
+      if(g.required && n < 1) return false;
+      return n <= g.max;
+    });
+  }
+  function updateOptionCta(){
+    const st = state.option;
+    if(!st) return;
+    const btn = $("optAddBtn");
+    if(!optionReady()){
+      btn.disabled = true;
+      btn.textContent = "필수 옵션을 골라 주세요";
+    } else {
+      btn.disabled = false;
+      btn.textContent = won(optionUnitPrice() * st.qty) + " 담기";
+    }
+  }
+
+  function addOptionToCart(){
+    const st = state.option;
+    if(!st || !optionReady()) return;
+    const opts = [];
+    st.groups.forEach(g => {
+      const picked = st.sel[g.id] || [];
+      g.choices.forEach(c => {
+        if(picked.indexOf(c.id) !== -1){
+          opts.push({ groupId: g.id, groupName: g.name, choiceId: c.id, label: c.name, extra: c.price });
+        }
+      });
+    });
+    const key = st.item.id + "|" + st.groups.map(g => g.id + ":" + (st.sel[g.id] || []).slice().sort().join(",")).join(";");
+    const existing = state.cart.find(l => l.key === key);
+    if(existing){
+      existing.qty = Math.min(99, existing.qty + st.qty);
+    } else {
+      state.cart.push({
+        key,
+        itemId: st.item.id,
+        name: st.item.name,
+        art: st.item.art,
+        unitPrice: optionUnitPrice(),
+        qty: st.qty,
+        options: opts,
+      });
+    }
+    const name = st.item.name, qty = st.qty;
+    closeSheets();
+    renderCart();
+    showToast(name + " " + qty + "개를 장바구니에 담았어요");
+  }
+
+  /* ── 장바구니 ── */
+  function cartCount(){ return state.cart.reduce((s, l) => s + l.qty, 0); }
+  function lineTotal(l){ return l.unitPrice * l.qty; }
+  function cartTotal(){ return state.cart.reduce((s, l) => s + lineTotal(l), 0); }
+
+  function renderCart(){
+    const n = cartCount();
+    $("cartCount").textContent = n;
+    $("cartBarPrice").textContent = won(cartTotal());
+    $("cartBar").classList.toggle("show", n > 0);
+    document.body.classList.toggle("cart-on", n > 0);
+    if($("cartSheet").classList.contains("open")) renderCartSheet();
+  }
+
+  function updateFreeMeter(){
+    const el = $("freeMeter");
+    if(!el) return;
+    if(!state.cart.length || state.orderType !== "delivery"){ el.hidden = true; return; }
+    const total = cartTotal();
+    const FREE = STORE.freeDelivery, MIN = STORE.minOrder;
+    el.hidden = false;
+    const pct = Math.max(0, Math.min(100, total / FREE * 100));
+    el.className = "free-meter" + (total >= FREE ? " done" : (total < MIN ? " warn" : ""));
+    let msg;
+    if(total >= FREE){
+      msg = won(FREE) + " 이상 주문 완료! 무료배달이 적용돼요";
+    } else if(total < MIN){
+      msg = "배달 최소주문금액 " + won(MIN) + "까지 " + won(MIN - total) + " 남았어요!<br>" + won(FREE) + " 이상 무료배달까지 " + won(FREE - total) + " 남았어요";
+    } else {
+      msg = won(FREE) + " 이상 무료배달까지 " + won(FREE - total) + " 남았어요!";
+    }
+    el.innerHTML =
+      '<div class="fm-head"><span>🛵 ' + (total >= FREE ? '무료배달 적용' : '무료배달') + '</span><span class="fm-goal">' + won(FREE) + ' 이상</span></div>' +
+      '<div class="fm-track" role="progressbar" aria-label="무료배달까지 남은 금액" aria-valuemin="0" aria-valuemax="' + FREE + '" aria-valuenow="' + Math.min(total, FREE) + '">' +
+        '<div class="fm-fill" style="width:' + pct.toFixed(1) + '%"></div>' +
+        '<span class="fm-tick" style="left:' + (MIN / FREE * 100).toFixed(1) + '%" aria-hidden="true"></span>' +
+      '</div>' +
+      '<div class="fm-msg">' + msg + '</div>';
+  }
+
+  function renderCartSheet(){
+    const host = $("cartItems");
+    const empty = state.cart.length === 0;
+    $("callGuide").hidden = empty;
+    $("orderDetail").hidden = empty;
+    updateCallGuide();
+    if(empty){
+      host.innerHTML = '<div class="cart-empty">장바구니가 비어 있어요<button type="button" id="goMenuBtn">메뉴 담으러 가기</button></div>';
+      $("freeMeter").hidden = true;
+    } else {
+      host.innerHTML = state.cart.map((l, idx) =>
+        '<div class="cart-item" data-idx="' + idx + '">' +
+          '<div class="ci-top">' +
+            '<div class="ci-name">' + esc(l.name) + '</div>' +
+            '<div class="ci-price">' + won(lineTotal(l)) + '</div>' +
+          '</div>' +
+          '<div class="ci-opts">' + (l.options.length ? esc(l.options.map(o => o.label + (o.extra ? " (+" + o.extra.toLocaleString("ko-KR") + "원)" : "")).join(" · ")) : '기본') + '</div>' +
+          '<div class="ci-bottom">' +
+            '<div class="stepper sm">' +
+              '<button type="button" data-act="minus" data-idx="' + idx + '" aria-label="수량 줄이기"' + (l.qty <= 1 ? ' disabled' : '') + '>−</button>' +
+              '<span>' + l.qty + '개</span>' +
+              '<button type="button" data-act="plus" data-idx="' + idx + '" aria-label="수량 늘리기">+</button>' +
+            '</div>' +
+            '<span class="ci-unit">' + won(l.unitPrice) + ' × ' + l.qty + '</span>' +
+            '<button type="button" class="ci-remove" data-act="remove" data-idx="' + idx + '" aria-label="' + esc(l.name) + ' 빼기">✕</button>' +
+          '</div>' +
+        '</div>'
+      ).join("");
+      $("totalValue").textContent = won(cartTotal());
+    }
+    updateFreeMeter();
+  }
+
+  function showToast(msg, high){
+    const t = $("toast");
+    t.textContent = msg;
+    t.classList.toggle("high", !!high);
+    t.classList.add("show");
+    clearTimeout(showToast._tm);
+    showToast._tm = setTimeout(() => t.classList.remove("show"), 2200);
+  }
+
+  /* ── 시트 열기/닫기 ── */
+  function openSheet(el){
+    document.querySelectorAll(".sheet.open").forEach(s => { if(s !== el) s.classList.remove("open"); });
+    el.classList.add("open");
+    $("backdrop").classList.add("show");
+    document.body.classList.add("locked", "sheet-open");
+  }
+  function closeSheets(){
+    document.querySelectorAll(".sheet.open").forEach(s => s.classList.remove("open"));
+    $("backdrop").classList.remove("show");
+    document.body.classList.remove("locked", "sheet-open");
+    state.option = null;
+  }
+
+  function openCart(){
+    if(!state.cart.length) return;
+    renderCartSheet();
+    openSheet($("cartSheet"));
+    $("cartScroll").scrollTop = 0;
+  }
+
+  /* ── 이벤트 연결 ── */
+  function bindEvents(){
+    $("segDelivery").addEventListener("click", () => setOrderType("delivery"));
+    $("segPickup").addEventListener("click", () => setOrderType("pickup"));
+    $("cartSegDelivery").addEventListener("click", () => setOrderType("delivery"));
+    $("cartSegPickup").addEventListener("click", () => setOrderType("pickup"));
+
+    $("tabs").addEventListener("click", (e) => {
+      const tab = e.target.closest(".tab");
+      if(!tab) return;
+      const idx = Number(tab.dataset.idx);
+      setActiveTab(idx);
+      lockSpyForScroll();
+      const sec = $("sec-" + idx);
+      if(sec) sec.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+
+    $("menuRoot").addEventListener("click", (e) => {
+      const row = e.target.closest(".menu-item");
+      if(row) openOption(row.dataset.item);
+    });
+
+    $("optionSheet").addEventListener("click", (e) => {
+      const chip = e.target.closest(".opt-row");
+      if(!chip || !state.option || chip.disabled) return;
+      const g = state.option.groups.find(x => x.id === chip.dataset.group);
+      if(!g) return;
+      const cid = chip.dataset.choice;
+      const cur = state.option.sel[g.id] || [];
+      if(g.max === 1){
+        if(cur.indexOf(cid) !== -1){
+          if(!g.required) delete state.option.sel[g.id];
+        } else {
+          state.option.sel[g.id] = [cid];
+        }
+      } else {
+        if(cur.indexOf(cid) !== -1){
+          const next = cur.filter(x => x !== cid);
+          if(next.length) state.option.sel[g.id] = next; else delete state.option.sel[g.id];
+        } else if(cur.length < g.max){
+          state.option.sel[g.id] = cur.concat(cid);
+        }
+      }
+      renderOptionGroups();
+    });
+    $("optMinus").addEventListener("click", () => {
+      if(!state.option) return;
+      state.option.qty = Math.max(1, state.option.qty - 1);
+      renderOptionGroups();
+    });
+    $("optPlus").addEventListener("click", () => {
+      if(!state.option) return;
+      state.option.qty = Math.min(99, state.option.qty + 1);
+      renderOptionGroups();
+    });
+    $("optAddBtn").addEventListener("click", addOptionToCart);
+
+    $("cartBar").addEventListener("click", openCart);
+    $("cartClose").addEventListener("click", closeSheets);
+    $("backdrop").addEventListener("click", closeSheets);
+    document.addEventListener("keydown", (e) => {
+      if(e.key === "Escape") closeSheets();
+    });
+
+    $("cartItems").addEventListener("click", (e) => {
+      if(e.target.id === "goMenuBtn"){ closeSheets(); return; }
+      const btn = e.target.closest("[data-act]");
+      if(!btn) return;
+      const idx = Number(btn.dataset.idx);
+      const line = state.cart[idx];
+      if(!line) return;
+      const act = btn.dataset.act;
+      if(act === "plus") line.qty = Math.min(99, line.qty + 1);
+      if(act === "minus") line.qty = Math.max(1, line.qty - 1);
+      if(act === "remove") state.cart.splice(idx, 1);
+      renderCart();
+      renderCartSheet();
+      if(!state.cart.length) showToast("장바구니가 비었어요", true);
+    });
+
+    window.addEventListener("scroll", onScroll, { passive: true });
+  }
+
+  let tabEls = [];
+  function setActiveTab(idx){
+    tabEls.forEach(t => {
+      const on = Number(t.dataset.idx) === idx;
+      t.classList.toggle("on", on);
+      t.setAttribute("aria-selected", String(on));
+    });
+    const tabs = $("tabs");
+    const active = tabEls[idx];
+    if(active){
+      const left = active.offsetLeft - (tabs.clientWidth - active.offsetWidth) / 2;
+      tabs.scrollTo({ left: Math.max(0, left), behavior: "smooth" });
+    }
+  }
+  let spyLocked = false, spyUnlockTm = null, spySettleTm = null;
+  function lockSpyForScroll(){
+    spyLocked = true;
+    clearTimeout(spyUnlockTm);
+    spyUnlockTm = setTimeout(() => { spyLocked = false; }, 2400);
+  }
+  function onScroll(){
+    const tabs = $("tabs");
+    tabs.classList.toggle("stuck", window.scrollY > (tabs.offsetTop - 1));
+    if(spyLocked){
+      clearTimeout(spySettleTm);
+      spySettleTm = setTimeout(() => { spyLocked = false; }, 140);
+      return;
+    }
+    const probe = tabs.getBoundingClientRect().bottom + 12;
+    let current = 0;
+    tabEls.forEach(t => {
+      const sec = $("sec-" + t.dataset.idx);
+      if(sec && sec.getBoundingClientRect().top <= probe) current = Number(t.dataset.idx);
+    });
+    if(!tabEls[current] || !tabEls[current].classList.contains("on")) setActiveTab(current);
+  }
+
+  /* ── 시작 ── */
+  function init(){
+    applyStore();
+    renderBanner();
+    renderFooter();
+    renderMenu();
+    setOrderType("delivery");
+    bindEvents();
+    tabEls = Array.from(document.querySelectorAll(".tab"));
+    renderCart();
+    window.__ppc = { state, openOption, openCart, setOrderType, groupsFor, cartTotal, renderCartSheet }; 
+  }
+
+  if(document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
+  else init();
+})();
+</script>
+</body>
+</html>
